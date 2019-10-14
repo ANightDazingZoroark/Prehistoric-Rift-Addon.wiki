@@ -1,0 +1,191 @@
+This is the master list of mobs that will be added to the addon. Please note that this could be changed from time to time.
+=Dinosaurs=
+*Ankylosaurus (plains, sparse forest, mountains, giant tree taiga)
+**lots o knockback
+**lots of health
+**somewhat ok damage
+*Apatosaurus (forest, sparse forest, beach)
+**destroys anything that is of a lower toughness than iron
+**carries chests, turrets, and players
+*Argentinosaurus
+**good luck
+**carries chests, furnaces, crafting tables, brewing stands, farms, turrets, and many players
+*Baryonyx (swamp, river, beach)
+**creates whirlpools that knock back mobs and stun them when in water
+*Carnotaurus (plains, snowy tundra)
+*Dilophosaurus (plains, forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
+**frills and poison + blinding spit
+*Gallimimus (plains)
+**faster than horse but can't jump
+*Giganotosaurus (dark forest, sparse forest, giant tree taiga)
+**break stuff on land
+**slow, not a lot of health, and lots o damage
+*Lythronax (plains, mountain, savanna, badlands)
+**can roar to grant regeneration, absorption, resistance, and fire protection to all mobs near it
+*Monolophosaurus (desert, savanna, badlands)
+**frills and rapid firing of quills (up to 50 before regenerating)
+*Oviraptor (plains, sparse forest, jungle, jungle, taiga, giant tree taiga)
+**raids your crops and kills your livestock
+*Pachycephalosaurus (plains, forest, dark forest, jungle, taiga)
+**destroys anything up to iron strength with charge attack
+**charge attack can also damage players and knock them off
+**can't move after 5 charges before usable again; gets damaged after it hits its target
+*Pachyrhinosaurus (snowy tundra, ice spikes, snowy taiga, snowy beach, mountain)
+*Parasaurolophus (plains, forest, dark forest, sparse forest, beach, taiga, giant tree taiga)
+*Protoceratops (desert, savanna, badlands)
+*Ppinosaurus (swamp, river, beach)
+**aquatic + land monster
+*Stegosaurus (plains, sparse forest, forest)
+**deals lots o damage
+**has 3 colorful variants
+*Therizinosaurus (sparse forest, jungle)
+**can use its sharp claws to destroy anything as hard as wood and slice mobs to death
+*Triceratops (plains, sparse forest, beach)
+**has a charge attack and a simple stab attack
+*Tyrannosaurus (plains, sparse forest, mountains)
+**what else
+**can roar to scare off most mobs around it
+*Utahraptor (plains, forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
+**climb walls
+**can pounce onto any mob to rape them
+**found in packs
+*Velociraptor (desert, savanna, badlands)
+**comes in packs
+**if hurt, will call up its packmates
+**when tamed, all velociraptors within a 5 x 5 are get tamed
+**can climb walls, and gang rape anything
+*Yi qui (forest, dark forest, sparse forest, jungle)
+**kick players off their mounts
+*yutyrannus (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
+**can roar to grant strength and swiftness to all mobs near it
+*Zalmoxes (plains)
+**maintain farmlands (including sugarcane and netherwart)
+**destroy melons and pumpkins
+
+=Reptiles=
+*Dimorphodon (swamp, jungle, beach)
+**spectating
+*Dsungaripterus (jungle, mountain, desert, savanna, badlands)
+**flyable
+**snipe down enemies from the sky or the walls with a sharp quill
+*Elasmosaurus (warm ocean, lukewarm ocean, ocean)
+**strangle up stuff in water
+*Kaprosuchus (swamp)
+**grabs players and continuously damages them
+*Liopluerodon (warm ocean, lukewarm ocean)
+*Megalania (desert, savanna, badlands)
+**poison bite
+**can leave a 5 x 5 acid puddle to damage and corrode armor
+*Mosasaurus (lukewarm ocean, ocean)
+**carries chests, turrets, and players near surface
+*Plesiosaurus (swamp, river)
+*Pteranadon (plains, jungle, beach, mountain)
+**ridable
+**flying
+*Quetzalcoatlus (plains, mountains, desert, savanna, badlands)
+**carries chests, turrets, and players while in air
+**slow
+*Sarcosuchus (swamp)
+*Titanoboa (forest, dark forest, sparse forest, swamp, jungle)
+**strangle up stuff
+*Tylosaurus (warm ocean, lukewarm ocean, ocean)
+**raptors but underwater
+
+=Mammals=
+*Aegyptopithecus (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
+*Camelops (desert, badlands)
+**llama clone but for deserts oof
+*Castoroides (swamp, river)
+**chops down trees and converts them into planks
+*Cave Bear (snowy tundra, snowy taiga, taiga, giant tree taiga)
+*Chalicotherium (snowy taiga, taiga, giant tree taiga)
+*Dimetrodon(swamp, desert, badlands)
+*Direwolf (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
+**somewhat bigger than wolves
+**same ai as wolves
+**can sniff out mobs
+**if tamed and it's nighttime, can turn into a werewolf and has more enhanced abilities
+*Doediecurus (plains, mountains, snowy taiga, taiga, giant tree taiga)
+*Entelodon (forest, dark forest, sparse forest, desert, badlands)
+*Gigantopithecus(bamboo forest)
+**Bigfoot aaaa
+**Destroys anything below iron strength
+**Can throw rider into le sky
+*Livyatan (cold ocean)
+**knockback anything in front of it
+*Megaloceros(snowy tundra, mountains, giant tree taiga)
+*Megatherium (snowy taiga, taiga, giant tree taiga)
+**turns blocks in a 3 x 3 area and 8 blocks high into a weapon; the structure it used gets destroyed
+*Moschops (forest, dark forest, sparse forest, jungle, desert, savanna, badlands)
+*Paracerethium (snowy tundra, snowy taiga, taiga, giant tree taiga)
+*Phiomia (plains, forest, dark forest, sparse forest, jungle, taiga, giant tree taiga, savanna)
+**can boost EXP gain
+*Protocoptodon (snowy tundra, snowy taiga, savanna, badlands)
+**can do lots of knockback but no damage
+**jumps fast
+*Purlovia (dark forest, jungle, snowy taiga, taiga)
+**mine up stone and ores efficiently
+**can climp up walls and ceilings
+*Quagga (plains, snowy tundra, savanna)
+**same speed as horse but can jump higher
+*Smilodon (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
+**raptors but in colder areas
+*Wooly Mammoth (snowy tundra)
+**stab attack
+**frost breath that immobolizes anything in front of it
+**stone edge that can damage anything in a 3 x 8 area in front of it
+*Wooly Rhino (snowy tundra, snowy taiga)
+**charge attack does more damage than the trike's
+
+=Fish=
+*Coelacanth (swamp, warm ocean, lukewarm ocean)
+*Dunkelosteous (deep lukewarm ocean, deep ocean)
+**break stuff underwater
+*Leedsichthys (lukewarm ocean, ocean)
+*Megalodon (warm ocean, lukewarm ocean, ocean)
+*Onchopristis (swamp)
+*Xiphactinus (warm ocean)
+
+=Birds=
+*Alexornis (almost anywhere)
+*Argentavis (dark forest, snowy taiga, mountain, taiga, giant tree taiga)
+**flyable
+**can do divebomb
+*Kairuku (beach, snowy beach)
+**penguins
+**can farm fish and other forms of loot
+*Laughing Owl (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
+*Moa (sparse forest)
+*Terror Bird (plains, snowy tundra)
+
+=Amphibians=
+*Beelzebufo (swamp)
+**jumps at crazy high heights
+**uses long tongue to grab players
+*Diplocaulus (swamp, river)
+**provides infinite oxygen if ridden
+*Prionosuchus (swamp, river, warm ocean, lukewarm ocean)
+
+=Arthropods=
+*Anomalocaris (swamp, deep lukewarm ocean, deep ocean)
+**is invisible until it attacks
+**when tamed and ridden, it can make the rider invisible as well
+**drains life from anything it attacks
+*Arthropluera (forest, dark forest, sparse forest, swamp, jungle)
+**horse that can climb
+*Eurypterus (lukewarm ocean, ocean)
+*Halucigenia (deep lukewarm ocean, deep ocean)
+*Meganeura (swamp)
+**swarm the living shit out of anything if attacked
+*Nautilus (swamp, warm ocean, lukewarm ocean, ocean)
+*Opabinia (river, warm occean)
+*Pulmonoscorpius [0.8.0] (dark forest, swamp)
+**can do lots of damage and poison
+*Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
+*Tusoteuthis (deep lukewarm ocean, deep ocean)
+
+=Bosses=
+*Indominus Rex
+*Indoraptor
+*Ultimasaurus
+*Potato Mammoth <s>im looking at you gav</s>
