@@ -1,0 +1,34 @@
+This page will be about the new features that will be added by the addon (besides the mobs of course)
+
+=Items=
+*Exotic Meat
+**Dropped by most of the new mobs
+**Can be cooked
+*Dodo Meat
+**Dropped exclusively by Dodos
+**Grants absorption
+*Exotic Feathers
+**Dropped by anything with feathers
+**Can be turned into feathers
+*Tribute Items
+**Every new mob will drop their own tribute item
+*Platform
+**Used on Mosasaurus and Quetzal only
+**Allows riders to fire missiles or drop TNT
+=Biomes=
+*Sparse Forest
+**Counterpart of forest where the trees grow far away from each other to make space for certain dinos
+=Others=
+*Summoning Box
+**Can be used to summon creatures
+**Summoning requires an entire stack of a mob's tribute item
+*Upgrade Totem
+**Can be used to upgrade creatures in a 15 x 15 area around it
+**Upgrading uses up a mob's tribute item
+*Nests
+**Will spawn randomly throughout the world containing eggs
+**Appearance depends on the eggs in the nest and area it is in
+*Eggs
+**Will be laid by whatever the hell can lay eggs
+**If player is in a 7 x 7 range within them, the baby is automatically tamed to them
+**Breeding can also make eggs
