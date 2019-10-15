@@ -1,0 +1,10 @@
+=[UPCOMING]=
+==[0.0.3]==
+*Add Triceratops
+*Add Utahraptor
+==[0.0.2]==
+*Add exotic meat
+*Add tribute items
+==[0.0.1]==
+*Add Stegosaurus
+*Add Tyrannosaurus
