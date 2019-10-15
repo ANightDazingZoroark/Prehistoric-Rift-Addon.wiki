@@ -1,4 +1,5 @@
-=[UPCOMING]=
+This is the list of patch notes available for the addon, as well as plans for upcoming updates
+=UPCOMING=
 ==[0.0.3]==
 *Add Triceratops
 *Add Utahraptor
