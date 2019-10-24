@@ -33,7 +33,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Pachyrhinosaurus (snowy tundra, ice spikes, snowy taiga, snowy beach, mountain)
 *Parasaurolophus (plains, forest, dark forest, sparse forest, beach, taiga, giant tree taiga)
 *Protoceratops (desert, savanna, badlands)
-*Ppinosaurus (swamp, river, beach)
+*Spinosaurus (swamp, river, beach)
 **aquatic + land monster
 *Stegosaurus (plains, sparse forest, forest)
 **deals lots o damage
@@ -183,6 +183,21 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **can do lots of damage and poison
 *Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
 *Tusoteuthis (deep lukewarm ocean, deep ocean)
+
+=Hybrids=
+*Stegoceratops (stego + trike)
+*Spinosuchus (spino + sarcosuchus)
+*Ankylodon (ankylosaurus + pteranadon)
+*Anomaloscorpius (anomalocaris + pulmonoscorpius)
+
+=Synths=
+Synths are basically animals that have been forcibly evolved into various random creatures.
+*Bakunawa
+*Wyvern
+*Gorgoroth (some random demon-like being with a sheep head and horns)
+*Chupacabra
+*Dimborgir (a spiked velociraptor with a white hue; can turn invisible)
+*Wraither (a reptile-like being that latches itself onto players & villagers, then controls their brains and takes nutrients from their bodies)
 
 =Bosses=
 *Indominus Rex
