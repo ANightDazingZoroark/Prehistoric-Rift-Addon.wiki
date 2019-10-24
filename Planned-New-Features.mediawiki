@@ -18,13 +18,27 @@ This page will be about the new features that will be added by the addon (beside
 =Biomes=
 *Sparse Forest
 **Counterpart of forest where the trees grow far away from each other to make space for certain dinos
-=Others=
+=Structures=
+*Abandoned Laboratories
+**Sort of like dungeons
+**Will contain failed species, scientists, and free loot
+**Has genetic codes for synth species which can be created
+
+=Blocks=
 *Summoning Box
 **Can be used to summon creatures
 **Summoning requires an entire stack of a mob's tribute item
 *Upgrade Totem
 **Can be used to upgrade creatures in a 15 x 15 area around it
 **Upgrading uses up a mob's tribute item
+*DNA Mixer
+**Combines 2 compatible species to make hybrid DNA
+*Genetic Code Reader
+**Analyzes genetic codes to get DNA for synth species
+*Cultivator
+**Place DNA and some food to turn the DNA into an egg or an embryo
+
+=Others=
 *Nests
 **Will spawn randomly throughout the world containing eggs
 **Appearance depends on the eggs in the nest and area it is in
