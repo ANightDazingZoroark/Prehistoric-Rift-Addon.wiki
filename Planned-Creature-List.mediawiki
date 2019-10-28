@@ -32,6 +32,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **can't move after 5 charges before usable again; gets damaged after it hits its target
 *Pachyrhinosaurus (snowy tundra, ice spikes, snowy taiga, snowy beach, mountain)
 *Parasaurolophus (plains, forest, dark forest, sparse forest, beach, taiga, giant tree taiga)
+*Pelecanmimus
 *Protoceratops (desert, savanna, badlands)
 *Spinosaurus (swamp, river, beach)
 **aquatic + land monster
