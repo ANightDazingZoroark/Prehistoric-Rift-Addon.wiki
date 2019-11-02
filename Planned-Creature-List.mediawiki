@@ -13,6 +13,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Baryonyx (swamp, river, beach)
 **creates whirlpools that knock back mobs and stun them when in water
 *Carnotaurus (plains, snowy tundra)
+*Dromeasaurus (the nether)
 *Dilophosaurus (plains, forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
 **frills and poison + blinding spit
 *Gallimimus (plains)
@@ -59,7 +60,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **can climb walls, and gang rape anything
 *Yi qui (forest, dark forest, sparse forest, jungle)
 **kick players off their mounts
-*yutyrannus (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
+*Yutyrannus (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
 **can roar to grant strength and swiftness to all mobs near it
 *Zalmoxes (plains)
 **maintain farmlands (including sugarcane and netherwart)
@@ -75,6 +76,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **snipe down enemies from the sky or the walls with a sharp quill
 *Elasmosaurus (warm ocean, lukewarm ocean, ocean)
 **strangle up stuff in water
+*Eryops (the nether)
 *Hatzegopteryx (the end)
 **summoned by the enderdragon to fuck with the player
 *Kaprosuchus (swamp)
@@ -92,9 +94,12 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Quetzalcoatlus (plains, mountains, desert, savanna, badlands)
 **carries chests, turrets, and players while in air
 **slow
+*Rhamphorhynchus (the nether)
 *Sarcosuchus (swamp)
+*Scutosaurus (the end)
 *Titanoboa (forest, dark forest, sparse forest, swamp, jungle)
 **strangle up stuff
+*Titanophoneus (the nether)
 *Tylosaurus (warm ocean, lukewarm ocean, ocean)
 **raptors but underwater
 
@@ -127,6 +132,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Paracerethium (snowy tundra, snowy taiga, taiga, giant tree taiga)
 *Phiomia (plains, forest, dark forest, sparse forest, jungle, taiga, giant tree taiga, savanna)
 **can boost EXP gain
+*Pristerognathus (the nether)
 *Protocoptodon (snowy tundra, snowy taiga, savanna, badlands)
 **can do lots of knockback but no damage
 **jumps fast
@@ -171,6 +177,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **uses long tongue to grab players
 *Diplocaulus (swamp, river)
 **provides infinite oxygen if ridden
+*Lepospondyli (the end)
 *Prionosuchus (swamp, river, warm ocean, lukewarm ocean)
 
 =Arthropods=
