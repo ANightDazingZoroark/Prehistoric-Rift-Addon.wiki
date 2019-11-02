@@ -31,8 +31,6 @@ This page will be about the new features that will be added by the addon (beside
 *Upgrade Totem
 **Can be used to upgrade creatures in a 15 x 15 area around it
 **Upgrading uses up a mob's tribute item
-*DNA Mixer
-**Combines 2 compatible species to make hybrid DNA
 *Genetic Code Reader
 **Analyzes genetic codes to get DNA for synth species
 *Cultivator
