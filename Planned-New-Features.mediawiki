@@ -41,6 +41,13 @@ This page will be about the new features that will be added by the addon (beside
 =Mob Behaviors=
 *Sleeping
 
+=Events=
+Events can happen randomly in the overworld, and during such events, various mobs will suddenly spawn.
+*Raptor Raid
+**Utahraptors, Velociraptors, or Tylosauruses will spawn
+*Netherstorm
+*Endgame
+
 =Others=
 *Nests
 **Will spawn randomly throughout the world containing eggs
