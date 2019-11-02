@@ -38,6 +38,9 @@ This page will be about the new features that will be added by the addon (beside
 *Cultivator
 **Place DNA and some food to turn the DNA into an egg or an embryo
 
+=Mob Behaviors=
+*Sleeping
+
 =Others=
 *Nests
 **Will spawn randomly throughout the world containing eggs
