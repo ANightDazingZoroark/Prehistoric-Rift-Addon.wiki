@@ -52,3 +52,30 @@
 **Drops Parasaur Horns, which can be used to make other parasaurs follow the user
 **Can be tamed, and, when ridden, the rider can use right click (Win 10) or tap n hold (touchscreen) to make other parasaurs follow
 **Drop parasaur meat, which is the same as porkchop when cooked
+==0.5.0 (The Water Update)==
+*Added Sarcosuchus
+*Added Coelacanth
+*Added Anomalocaris
+==0.6.0 (Plainly Plain Update)==
+*Added Dilophosaurus
+*Added Ankylosaurus
+*Added Gallimimus
+==0.7.0 (Take to the Skies Update)==
+*Added Dimorphodon
+*Added Pteranadon
+==0.8.0 (The Hardcore Update)==
+*Added custom title screen
+*Added Dinopedia
+*Changed some textures
+*Made most vanilla mobs stop spawning
+*Added grass fiber (obtained by destroying grass with hands)
+**Can be used to craft grass string, which acts like good ol' string
+*Added animal meals
+**Can me made in mortar & pestle from treats
+**Used for age boosting
+*Added mortar and pestle 
+**Can be used to make gunpowder and animal meals
+*Added saltpetre ore
+**Drops saltpetre, meant for making gunpowder
+*Added sulfur ore
+**Drops sulfur, used for making gunpowder, and many more items to come
