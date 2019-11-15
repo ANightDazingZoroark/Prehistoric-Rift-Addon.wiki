@@ -2,7 +2,7 @@
 ==0.1.0==
 *Added Stegosaurus
 **Is ridable
-*Tamable with most crops
+**Tamable with most crops
 *Added Tyrannosaurus
 **Is ridable
 **Tamable with most meats (babies only)
@@ -13,7 +13,7 @@
 **Not that much nutrition from cooked exotic meat
 *Added treats
 **Can be used to tame the mobs in the addon
-**Counterparts are:
+**Types are:
 ***Leafy treats
 ***Sweet berry treats
 ***Grassy treats
