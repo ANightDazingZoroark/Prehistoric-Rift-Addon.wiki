@@ -197,6 +197,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **can do lots of damage and poison
 *Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
 *Tusoteuthis (deep lukewarm ocean, deep ocean)
+*Websteroprion 
 
 =Hybrids=
 *Stegoceratops (stego + trike)
