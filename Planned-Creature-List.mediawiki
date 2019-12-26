@@ -205,16 +205,6 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Ankylodon (ankylosaurus + pteranadon)
 *Anomaloscorpius (anomalocaris + pulmonoscorpius)
 
-=Synths=
-Synths are basically animals that have been forcibly evolved into various random creatures.
-*Bakunawa
-*Wyvern (lizards that have been biomechanically altered so that they can fly and breathe fire, ice, electricity, poison, or a strong wind)
-*Gorgoroth (some random demon-like being with a sheep head and horns)
-*Chupacabra
-*Dimborgir (a spiked velociraptor with a white hue; can turn invisible)
-*Wraither (a reptile-like being that latches itself onto players & villagers, then controls their brains and takes nutrients from their bodies)
-*Bitterfrost (a metallic monster that has to always remain cold)
-
 =Bosses=
 *Ultimasaurus
 *Hydra
