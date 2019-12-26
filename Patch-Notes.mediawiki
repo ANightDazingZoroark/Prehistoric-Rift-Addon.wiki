@@ -7,7 +7,8 @@
 **Is ridable
 **Tamable with most meats (babies only)
 **Right click (Win 10) or tap n hold (touchscreen) while riding to make it roar
-==0.1.1 (Item Bounty Update)==
+==0.2.0 (Item Bounty Update)==
+*Added command staff
 *Added exotic meat
 **Gives hunger when eaten, but can be cooked
 **Not that much nutrition from cooked exotic meat
@@ -25,10 +26,10 @@
 **Includes
 ***Tyrannosaurus arm
 ***Stegosaurus plate
-==0.2.0 (Model Update)==
+==0.3.0 (Model Update)==
 *Changed Tyrannosaurus model and animations
 *Changed Stegosaurus model and animations
-==0.3.0 (Birby Update)==
+==0.4.0 (Birby Update)==
 *Added Utahraptors
 **Adults spawn in packs
 **Babies spawn alone
@@ -45,7 +46,7 @@
 *Added new tribute items
 **Utahraptor claw
 **Triceratops frill
-==0.4.0 (The Herding Update)==
+==0.5.0 (The Herding Update)==
 *Added Apatosaurus
 *Added Parasaurolophus
 **Way better than pigs
@@ -53,18 +54,18 @@
 **Can be tamed, and, when ridden, the rider can use right click (Win 10) or tap n hold (touchscreen) to make other parasaurs follow
 **Drop parasaur meat, which is the same as porkchop when cooked
 *Added Dimetrodon
-==0.5.0 (The Water Update)==
+==0.6.0 (The Water Update)==
 *Added Sarcosuchus
 *Added Coelacanth
 *Added Anomalocaris
-==0.6.0 (Plainly Plain Update)==
+==0.7.0 (Plainly Plain Update)==
 *Added Dilophosaurus
 *Added Ankylosaurus
 *Added Gallimimus
-==0.7.0 (Take to the Skies Update)==
+==0.8.0 (Take to the Skies Update)==
 *Added Dimorphodon
 *Added Pteranadon
-==0.8.0 (The Hardcore Update)==
+==0.9.0 (The Hardcore Update)==
 *Added custom title screen
 *Added Dinopedia
 *Changed some textures
