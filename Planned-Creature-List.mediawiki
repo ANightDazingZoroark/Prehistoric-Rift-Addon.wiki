@@ -13,9 +13,11 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Baryonyx (swamp, river, beach)
 **creates whirlpools that knock back mobs and stun them when in water
 *Carnotaurus (plains, snowy tundra)
+*Corythosaurus
 *Dromeasaurus (the nether)
 *Dilophosaurus (plains, forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
 **frills and poison + blinding spit
+*Edmontosaurus
 *Gallimimus (plains)
 **faster than horse but can't jump
 *Giganotosaurus (dark forest, sparse forest, giant tree taiga)
