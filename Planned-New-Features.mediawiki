@@ -16,36 +16,32 @@ This page will be about the new features that will be added by the addon (beside
 **Used on Mosasaurus and Quetzal only
 **Allows riders to fire missiles or drop TNT
 =Biomes=
-*Sparse Forest
-**Counterpart of forest where the trees grow far away from each other to make space for certain dinos
+All the biomes will get an overhaul of some kind
 =Structures=
 *Abandoned Laboratories
 **Sort of like dungeons
 **Will contain failed species, scientists, and free loot
-**Has genetic codes for synth species which can be created
-
+*Titanomyrma nest
+**Dungeons with Titanomyrma all around
+**Full of zombies and skeletons growing mysterious fungi while being watched over by Titanomyrma
+*Spider nest
+**Dungeons full of spiders and cobwebs, noice
 =Blocks=
 *Summoning Box
 **Can be used to summon creatures
 **Summoning requires an entire stack of a mob's tribute item
-*Upgrade Totem
-**Can be used to upgrade creatures in a 15 x 15 area around it
-**Upgrading uses up a mob's tribute item
 *Genetic Code Reader
 **Analyzes genetic codes to get DNA for synth species
 *Cultivator
 **Place DNA and some food to turn the DNA into an egg or an embryo
-
 =Mob Behaviors=
 *Sleeping
-
 =Events=
 Events can happen randomly in the overworld, and during such events, various mobs will suddenly spawn.
 *Raptor Raid
 **Utahraptors, Velociraptors, or Tylosauruses will spawn
 *Netherstorm
 *Endgame
-
 =Others=
 *Nests
 **Will spawn randomly throughout the world containing eggs
