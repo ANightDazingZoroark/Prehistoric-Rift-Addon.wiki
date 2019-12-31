@@ -79,8 +79,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Elasmosaurus (warm ocean, lukewarm ocean, ocean)
 **strangle up stuff in water
 *Eryops (the nether)
-*Hatzegopteryx (the end)
-**summoned by the enderdragon to fuck with the player
+*Hatzegopteryx (ocean)
 *Kaprosuchus (swamp)
 **grabs players and continuously damages them
 *Liopluerodon (warm ocean, lukewarm ocean)
