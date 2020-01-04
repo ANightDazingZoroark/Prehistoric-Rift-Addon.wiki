@@ -1,0 +1,1 @@
+Please note that this is a developer wiki. Stuff that is logged here is usually in development unless specified, so just make some user wiki on Wikia or something.
