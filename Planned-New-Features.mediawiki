@@ -18,6 +18,12 @@ This page will be about the new features that will be added by the addon (beside
 *Custom Saddles
 **Will have chests attached to them
 **Different saddles fit different dinos
+*Treats
+**Can be used to tame stuff
+**Come in different kinds, and their effectiveness depends on creature to creature
+*Meals
+**Can boost growth of creatures
+**Come in different kinds, and their effectiveness depends on creature to creature
 =Biomes=
 All the biomes will get an overhaul of some kind, once the vanilla features (trees, plant distributions, and lakes) become editable
 =Structures=
