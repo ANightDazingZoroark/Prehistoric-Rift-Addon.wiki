@@ -7,16 +7,19 @@ This page will be about the new features that will be added by the addon (beside
 *Dodo Meat
 **Dropped exclusively by Dodos
 **Grants absorption
+*Hadrosaur Meat
+**Dropped by hadrosaurs (Parasaurolophus, Corythosaurus, and Edmontosaurus)
+**Grants saturation
 *Exotic Feathers
 **Dropped by anything with feathers
 **Can be turned into feathers
 *Tribute Items
 **Every new mob will drop their own tribute item
-*Platform
-**Used on Mosasaurus and Quetzal only
-**Allows riders to fire missiles or drop TNT
+*Custom Saddles
+**Will have chests attached to them
+**Different saddles fit different dinos
 =Biomes=
-All the biomes will get an overhaul of some kind
+All the biomes will get an overhaul of some kind, once the vanilla features (trees, plant distributions, and lakes) become editable
 =Structures=
 *Abandoned Laboratories
 **Sort of like dungeons
@@ -27,15 +30,14 @@ All the biomes will get an overhaul of some kind
 *Spider nest
 **Dungeons full of spiders and cobwebs, noice
 =Blocks=
+*Tool Forge
+**Use this to craft tools
+*Equipment Forge
+**Use this to craft armor and other equipment
+*Gunsmith
+**Use this to craft guns
 *Summoning Box
 **Can be used to summon creatures
-**Summoning requires an entire stack of a mob's tribute item
-*Genetic Code Reader
-**Analyzes genetic codes to get DNA for synth species
-*Cultivator
-**Place DNA and some food to turn the DNA into an egg or an embryo
-=Mob Behaviors=
-*Sleeping
 =Events=
 Events can happen randomly in the overworld, and during such events, various mobs will suddenly spawn.
 *Raptor Raid
@@ -50,3 +52,5 @@ Events can happen randomly in the overworld, and during such events, various mob
 **Will be laid by whatever the hell can lay eggs
 **If player is in a 7 x 7 range within them, the baby is automatically tamed to them
 **Breeding can also make eggs
+*Texture changes
+*Removing enchantments because yes
