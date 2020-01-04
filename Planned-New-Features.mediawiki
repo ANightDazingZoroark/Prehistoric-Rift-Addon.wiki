@@ -29,6 +29,11 @@ All the biomes will get an overhaul of some kind, once the vanilla features (tre
 **Full of zombies and skeletons growing mysterious fungi while being watched over by Titanomyrma
 *Spider nest
 **Dungeons full of spiders and cobwebs, noice
+*Beaver Dams
+**Full of Casteroides and various kinds of wood
+*Purlovia Burrow
+**Found in caves underground
+**Full of iron, gold, diamonds, and purlovias
 =Blocks=
 *Tool Forge
 **Use this to craft tools
