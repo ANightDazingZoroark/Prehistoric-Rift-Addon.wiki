@@ -163,13 +163,19 @@ This is the master list of mobs that will be added to the addon. Please note tha
 =Birds=
 *Alexornis (almost anywhere)
 *Argentavis (dark forest, snowy taiga, mountain, taiga, giant tree taiga)
+*Avisaurus
 **flyable
 **can do divebomb
+*Cathayornis
+*Enantiophoenix
 *Kairuku (beach, snowy beach)
 **penguins
 **can farm fish and other forms of loot
 *Laughing Owl (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
+*Longipteryx
 *Moa (sparse forest)
+Neuquenornis
+*Parapengornis
 *Terror Bird (plains, snowy tundra)
 
 =Amphibians=
