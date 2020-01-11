@@ -178,6 +178,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **uses long tongue to grab players
 *Diplocaulus (swamp, river)
 **provides infinite oxygen if ridden
+*Koolasuchus
 *Lepospondyli (the end)
 *Prionosuchus (swamp, river, warm ocean, lukewarm ocean)
 
