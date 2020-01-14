@@ -46,6 +46,7 @@
 *Added new tribute items
 **Utahraptor claw
 **Triceratops frill
+*Now utilizing the scripting api!
 ==0.5.0 (The Herding Update)==
 *Added Apatosaurus
 *Added Parasaurolophus
@@ -73,10 +74,8 @@
 *Added grass fiber (obtained by destroying grass with hands)
 **Can be used to craft grass string, which acts like good ol' string
 *Added animal meals
-**Can me made in mortar & pestle from treats
+**Can be made in mortar & pestle from treats
 **Used for age boosting
-*Added mortar and pestle 
-**Can be used to make gunpowder and animal meals
 *Added saltpetre ore
 **Drops saltpetre, meant for making gunpowder
 *Added sulfur ore
