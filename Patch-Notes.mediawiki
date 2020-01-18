@@ -1,12 +1,14 @@
-=Upcoming=
-==0.1.0==
-*Added Stegosaurus
-**Is ridable
-**Tamable with most crops
+=Current Patch Notes (0.1.0)=
 *Added Tyrannosaurus
-**Is ridable
-**Tamable with most meats (babies only)
-**Right click (Win 10) or tap n hold (touchscreen) while riding to make it roar
+**Wild adults are usually aggressive
+**Wild babies are quite aggressive to most mobs except players and can be tamed
+**Once tamed with most meats, can be chested and saddled
+**Can also attack targets, dealing 40 damage to players and 20 to everything else
+*Added Stegosaurus
+**Usually hang out in herds; attacking babies can cause the adults to become aggressive
+**When tamed with most crops or berries, can be chested and saddled
+**Can also attack targets, dealing 69420666 damage
+=Upcoming=
 ==0.2.0 (Item Bounty Update)==
 *Added command staff
 *Added exotic meat
