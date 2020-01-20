@@ -112,6 +112,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **chops down trees and converts them into planks
 *Cave Bear (snowy tundra, snowy taiga, taiga, giant tree taiga)
 *Chalicotherium (snowy taiga, taiga, giant tree taiga)
+*Desmostylus
 *Dimetrodon(swamp, desert, badlands)
 *Direwolf (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
 **somewhat bigger than wolves
