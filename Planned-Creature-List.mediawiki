@@ -10,11 +10,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Argentinosaurus
 **good luck
 **carries chests, furnaces, crafting tables, brewing stands, farms, turrets, and many players
-*Baryonyx (swamp, river, beach)
-**creates whirlpools that knock back mobs and stun them when in water
 *Carnotaurus (plains, snowy tundra)
 *Corythosaurus
 *Dromeasaurus (the nether)
+**Is capable of climbing walls and even gliding
 *Dilophosaurus (plains, forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
 **frills and poison + blinding spit
 *Edmontosaurus
