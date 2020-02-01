@@ -12,7 +12,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **carries chests, furnaces, crafting tables, brewing stands, farms, turrets, and many players
 *Carnotaurus (plains, snowy tundra)
 *Corythosaurus
-*Dromeasaurus (the nether)
+*Dromeasaurus (caves)
 **Is capable of climbing walls and even gliding
 *Dilophosaurus (plains, forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
 **frills and poison + blinding spit
@@ -22,6 +22,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Giganotosaurus (dark forest, sparse forest, giant tree taiga)
 **break stuff on land
 **slow, not a lot of health, and lots o damage
+*Gorgosaurus (the nether)
 *Lythronax (plains, mountain, savanna, badlands)
 **can roar to grant regeneration, absorption, resistance, and fire protection to all mobs near it
 *Monolophosaurus (desert, savanna, badlands)
@@ -35,12 +36,15 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Pachyrhinosaurus (snowy tundra, ice spikes, snowy taiga, snowy beach, mountain)
 *Parasaurolophus (plains, forest, dark forest, sparse forest, beach, taiga, giant tree taiga)
 *Pelecanmimus
+**Has a pouch in it's lower jaw that can hold fish
+**Said pouch can be utilized by the player
 *Protoceratops (desert, savanna, badlands)
+*Rugops (the end)
 *Spinosaurus (swamp, river, beach)
 **aquatic + land monster
 *Stegosaurus (plains, sparse forest, forest)
 **deals lots o damage
-*Stenonychosaurus (forest, the end)
+*Stenonychosaurus (forest)
 **nocturnal pack hunters that grant the wither effect to their targets
 **extremely intelligent, and can open doors
 *Therizinosaurus (sparse forest, jungle)
@@ -60,11 +64,11 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **when tamed, all velociraptors within a 5 x 5 are get tamed
 **can climb walls, and gang rape anything
 *Yi qui (forest, dark forest, sparse forest, jungle)
-**kick players off their mounts
+**basically a dragon that spews poison
 *Yutyrannus (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
 **can roar to grant strength and swiftness to all mobs near it
 *Zalmoxes (plains)
-**maintain farmlands (including sugarcane and netherwart)
+**maintain farmlands (including sugarcane and netherwart) in exchange for wheat
 **destroy melons and pumpkins
 
 =Reptiles=
@@ -88,6 +92,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Mosasaurus (lukewarm ocean, ocean)
 **carries chests, turrets, and players near surface
 *Plesiosaurus (swamp, river)
+*Prognathodon (the end)
 *Pteranadon (plains, jungle, beach, mountain)
 **ridable
 **flying
@@ -96,7 +101,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **slow
 *Rhamphorhynchus (the nether)
 *Sarcosuchus (swamp)
-*Scutosaurus (the end)
+*Scutosaurus
 *Titanoboa (forest, dark forest, sparse forest, swamp, jungle)
 **strangle up stuff
 *Titanophoneus (the nether)
@@ -105,6 +110,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 
 =Mammals=
 *Aegyptopithecus (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
+*Amphicyon (the end)
 *Camelops (desert, badlands)
 **llama clone but for deserts oof
 *Castoroides (swamp, river)
@@ -112,6 +118,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Cave Bear (snowy tundra, snowy taiga, taiga, giant tree taiga)
 *Chalicotherium (snowy taiga, taiga, giant tree taiga)
 *Desmostylus
+**Giant hippos that aren't really hippos
 *Dimetrodon(swamp, desert, badlands)
 *Direwolf (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
 **somewhat bigger than wolves
@@ -124,6 +131,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Bigfoot aaaa
 **Destroys anything below iron strength
 **Can throw rider into le sky
+**Eats bamboo
 *Livyatan (cold ocean)
 **knockback anything in front of it
 *Megaloceros(snowy tundra, mountains, giant tree taiga)
@@ -137,13 +145,14 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Protocoptodon (snowy tundra, snowy taiga, savanna, badlands)
 **can do lots of knockback but no damage
 **jumps fast
-*Purlovia (dark forest, jungle, snowy taiga, taiga)
+*Purlovia (underground)
 **mine up stone and ores efficiently
 **can climp up walls and ceilings
+**feeds on ores
 *Quagga (plains, snowy tundra, savanna)
 **same speed as horse but can jump higher
 *Smilodon (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
-**raptors but in colder areas
+**the fangs are now shorter and have spikes lined up on the back that point upward
 *Wooly Mammoth (snowy tundra)
 **stab attack
 **frost breath that immobolizes anything in front of it
@@ -163,15 +172,17 @@ This is the master list of mobs that will be added to the addon. Please note tha
 =Birds=
 *Alexornis (almost anywhere)
 *Argentavis (dark forest, snowy taiga, mountain, taiga, giant tree taiga)
-*Avisaurus
 **flyable
 **can do divebomb
+*Avisaurus
 *Cathayornis
 *Enantiophoenix
 *Kairuku (beach, snowy beach)
 **penguins
 **can farm fish and other forms of loot
 *Laughing Owl (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
+**nocturnal
+**when disturbed, will run and catch the attention of other mobs via a loud hoot
 *Longipteryx
 *Moa (sparse forest)
 *Neuquenornis
@@ -212,6 +223,35 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Spinosuchus (spino + sarcosuchus)
 *Ankylodon (ankylosaurus + pteranadon)
 *Anomaloscorpius (anomalocaris + pulmonoscorpius)
+
+=Nether Corrupted=
+Includes above mobs that spawn in the Nether, along with variants of following normal ones
+*Dromeasaurus
+*Spinosaurus
+*Utahraptor
+*Tyrannosaurus
+*Kaprosuchus
+*Purlovia
+*Parasaurolophus
+*Corythosaurus
+*Stegosaurus
+*Triceratops
+*Cave Bear
+
+=End Blacklight=
+Includes above mobs that spawn in End, along with variants of following normal ones
+*Mosasaurus
+*Scutosaurus
+*Pteranadon
+*Dromeasaurus
+*Utahraptor
+*Tyrannosaurus
+*Quetzacolactlus
+*Stenonychosaurus
+*Therezinosaurus
+*Ankylosaurus
+*Phiomia
+*Livyatan
 
 =Bosses=
 *Ultimasaurus
