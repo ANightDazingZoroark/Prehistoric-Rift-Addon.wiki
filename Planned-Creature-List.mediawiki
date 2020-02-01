@@ -174,7 +174,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Laughing Owl (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
 *Longipteryx
 *Moa (sparse forest)
-Neuquenornis
+*Neuquenornis
 *Parapengornis
 *Terror Bird (plains, snowy tundra)
 
