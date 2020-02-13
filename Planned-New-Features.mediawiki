@@ -27,10 +27,8 @@ This page will be about the new features that will be added by the addon (beside
 *Creature Armor
 **Yes its horse armor but for stuff that are not horses
 **Come in different kinds
-*Guns
-**Will take advantage of scripting api
 =Biomes=
-All the biomes will get an overhaul of some kind, once the vanilla features (trees, plant distributions, and lakes) become editable
+All the biomes will get an overhaul of some kind, and maybe new biomes will get added
 =Structures=
 *Abandoned Laboratories
 **Sort of like dungeons
@@ -45,11 +43,22 @@ All the biomes will get an overhaul of some kind, once the vanilla features (tre
 *Purlovia Burrow
 **Found in caves underground
 **Full of iron, gold, diamonds, and purlovias
+=Guns and other weaponry=
+Yep. They're powered by the aforementioned energy shards
+*Pistol
+*Revolver
+*Semi Automatic Rifle
+*Shotgun
+*Sniper Rifle
+*Semi Automatic Sniper
+*RPG
+*Grenade
+*Flame Bomb
+*Flashbang
+
 =Blocks=
-*Tool Forge
-**Use this to craft tools
-*Equipment Forge
-**Use this to craft armor and other equipment
+*Energy Generator
+**Can generate energy shards to make more advanced stuff
 *Gunsmith
 **Use this to craft guns
 *Summoning Stand
@@ -64,4 +73,4 @@ All the biomes will get an overhaul of some kind, once the vanilla features (tre
 **Breeding can also make eggs
 *Texture changes
 *Difficulty scaling
-*Gender
+*Genders for breeding purposes
