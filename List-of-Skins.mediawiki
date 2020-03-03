@@ -1,12 +1,12 @@
-This page will serve as a list of skins for the mobs (good luck to myself lol)
+This page will serve as a list of skins for the mobs
 ==Stegosaurus==
-*Orange/Yellow Plates; Green Body; Red belly
-*Red/Dark Green Plates; Yellow Body
-*Orange/Yellow Plates; Brown Body
-*Red/Orange Plates; Brown Body
+*Light Orange Body; Crimson/Red Orange Plates; Brown Spots
+*Grey Body; Light Blue/Black/Grey Plates; Light Blue/Black Spots
+*Light Green Body; Light Green/Dark Green Plates; Light Grey/Dark Green Spots
+*Yellow Body; Orange-ish Plates; Black Spots
 
 ==Tyrannosaurus==
-*Dark Red Feathers; Light Brown Body
-*Dark Brown Feathers: Light Brown Body
-*Black Feathers; Light Green Body
-*Light Grey Feathers; Dark Grey Body
+*Dark Red Feathers; Light Grey Body
+*Dark Brown Feathers; Light Brown Body
+*Dark Green Feathers; Dark Brown Body
+*Grey Feathers; Light Grey Body
