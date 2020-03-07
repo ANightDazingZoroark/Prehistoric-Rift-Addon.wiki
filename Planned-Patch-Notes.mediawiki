@@ -1,33 +1,3 @@
-=Current Patch Notes (0.1.0)=
-*Added Tyrannosaurus
-**Wild adults are usually aggressive
-**Wild babies are quite aggressive to most mobs except players and can be tamed
-**Once tamed with most meats, can be chested and saddled
-**Can also attack targets, dealing 40 damage to players and 20 to everything else
-*Added Stegosaurus
-**Usually hang out in herds; attacking babies can cause the adults to become aggressive
-**When tamed with most crops or berries, can be chested and saddled
-**Can also attack targets, dealing 69420666 damage
-=Upcoming=
-==0.2.0 (Item Bounty Update)==
-*Added command staff
-*Added exotic meat
-**Gives hunger when eaten, but can be cooked
-**Not that much nutrition from cooked exotic meat
-*Added treats
-**Can be used to tame the mobs in the addon
-**Types are:
-***Leafy treats
-***Sweet berry treats
-***Grassy treats
-***Rooted treats
-***Fish treats
-***Flesh treats
-*Added tribute items
-**Won't have some use until the future...
-**Includes
-***Tyrannosaurus arm
-***Stegosaurus plate
 ==0.3.0 (Model Update)==
 *Changed Tyrannosaurus model and animations
 *Changed Stegosaurus model and animations
