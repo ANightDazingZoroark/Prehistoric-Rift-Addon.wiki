@@ -12,7 +12,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **carries chests, furnaces, crafting tables, brewing stands, farms, turrets, and many players
 *Carnotaurus (plains, snowy tundra)
 *Corythosaurus
-*Dromeasaurus (caves)
+*Cristatusaurus (volcanoes)
+*Dakotaraptor (the end)
+**Can teleport and climb up walls
+*Dromeasaurus (the nether)
 **Is capable of climbing walls and even gliding
 *Dilophosaurus (plains, forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
 **frills and poison + blinding spit
@@ -76,12 +79,17 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **emerges from the void just to spit dragon breath
 *Dimorphodon (swamp, jungle, beach)
 **spectating
+*Dinilysia
+**Hides in the ground, and attacks when approached
+**Can give bad poison to its targets
 *Dsungaripterus (jungle, mountain, desert, savanna, badlands)
 **flyable
 **snipe down enemies from the sky or the walls with a sharp quill
 *Elasmosaurus (warm ocean, lukewarm ocean, ocean)
 **strangle up stuff in water
 *Eryops (the nether)
+**Found in nether wastes
+**If given treats, will dive down and deliver ancient debris to the player
 *Hatzegopteryx (ocean)
 *Kaprosuchus (swamp)
 **grabs players and continuously damages them
@@ -102,8 +110,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Rhamphorhynchus (the nether)
 *Sarcosuchus (swamp)
 *Scutosaurus
-*Titanoboa (forest, dark forest, sparse forest, swamp, jungle)
-**strangle up stuff
+**Can carry potions, water, and lava within their shells
 *Titanophoneus (the nether)
 *Tylosaurus (warm ocean, lukewarm ocean, ocean)
 **raptors but underwater
@@ -138,6 +145,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Megatherium (snowy taiga, taiga, giant tree taiga)
 **turns blocks in a 3 x 3 area and 8 blocks high into a weapon; the structure it used gets destroyed
 *Moschops (forest, dark forest, sparse forest, jungle, desert, savanna, badlands)
+*Palaeocastor
+**May spawn upon breaking naturally generated grass blocks or stone
+**If it's from stone, it may drop an ore
 *Paracerethium (snowy tundra, snowy taiga, taiga, giant tree taiga)
 *Phiomia (plains, forest, dark forest, sparse forest, jungle, taiga, giant tree taiga, savanna)
 **can boost EXP gain
@@ -158,7 +168,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **frost breath that immobolizes anything in front of it
 **stone edge that can damage anything in a 3 x 8 area in front of it
 *Wooly Rhino (snowy tundra, snowy taiga)
-**charge attack does more damage than the trike's
+**charge attack does more damage to mobs than the trike's
 
 =Fish=
 *Coelacanth (swamp, warm ocean, lukewarm ocean)
@@ -207,12 +217,13 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Arthropluera (forest, dark forest, sparse forest, swamp, jungle)
 **horse that can climb
 *Eurypterus (lukewarm ocean, ocean)
-*Halucigenia (deep lukewarm ocean, deep ocean)
+*Hallucigenia (deep lukewarm ocean, deep ocean)
+**Can be picked up and thrown as a projectile
 *Meganeura (swamp)
 **swarm the living shit out of anything if attacked
 *Nautilus (swamp, warm ocean, lukewarm ocean, ocean)
 *Opabinia (river, warm occean)
-*Pulmonoscorpius [0.8.0] (dark forest, swamp)
+*Pulmonoscorpius (dark forest, swamp)
 **can do lots of damage and poison
 *Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
 *Tusoteuthis (deep lukewarm ocean, deep ocean)
@@ -226,7 +237,6 @@ This is the master list of mobs that will be added to the addon. Please note tha
 
 =Nether Corrupted=
 Includes above mobs that spawn in the Nether, along with variants of following normal ones
-*Dromeasaurus
 *Spinosaurus
 *Utahraptor
 *Tyrannosaurus
@@ -243,7 +253,6 @@ Includes above mobs that spawn in End, along with variants of following normal o
 *Mosasaurus
 *Scutosaurus
 *Pteranadon
-*Dromeasaurus
 *Utahraptor
 *Tyrannosaurus
 *Quetzacolactlus
@@ -257,4 +266,3 @@ Includes above mobs that spawn in End, along with variants of following normal o
 *Ultimasaurus
 *Hydra
 *Potato Mammoth <s>im looking at you gav</s>
-*Serpenthyne (giant aquatic serpent)
