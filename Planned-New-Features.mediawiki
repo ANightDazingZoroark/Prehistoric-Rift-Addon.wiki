@@ -18,35 +18,37 @@ This page will be about the new features that will be added by the addon (beside
 *Custom Saddles
 **Will have chests attached to them
 **Different saddles fit different dinos
-*Treats
-**Can be used to tame stuff
-**Come in different kinds, and their effectiveness depends on creature to creature
 *Meals
 **Can boost growth of creatures
 **Come in different kinds, and their effectiveness depends on creature to creature
 *Creature Armor
 **Yes its horse armor but for stuff that are not horses
 **Come in different kinds
+
 =Biomes=
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
+*Volcanoes
+**Lots of lava, magma, and obsidian
+**Full of cristatusauruses and magma cubes
+*Prismarine chasm
+**lots of prismarine, kronosauruses, and guardians
+
 =Structures=
 *Abandoned Laboratories
 **Sort of like dungeons
 **Will contain failed species, scientists, and free loot
-*Titanomyrma nest
-**Dungeons with Titanomyrma all around
-**Full of zombies and skeletons growing mysterious fungi while being watched over by Titanomyrma
-*Spider nest
-**Dungeons full of spiders and cobwebs, noice
 *Beaver Dams
 **Full of Casteroides and various kinds of wood
 *Purlovia Burrow
 **Found in caves underground
 **Full of iron, gold, diamonds, and purlovias
+*Yi qui nest
+**A large nest Yi qui will only spawn in
+**Full of toxic waste and stuff
+
 =Guns and other weaponry=
 Yep. They're powered by the aforementioned energy shards
 *Pistol
-*Revolver
 *Semi Automatic Rifle
 *Shotgun
 *Sniper Rifle
@@ -62,7 +64,8 @@ Yep. They're powered by the aforementioned energy shards
 *Gunsmith
 **Use this to craft guns
 *Summoning Stand
-**Can be used to conjure creatures
+**Can be used to conjure creatures with sufficient amount of tribute items
+
 =Others=
 *Nests
 **Will spawn randomly throughout the world containing eggs
@@ -73,4 +76,3 @@ Yep. They're powered by the aforementioned energy shards
 **Breeding can also make eggs
 *Texture changes
 *Difficulty scaling
-*Genders for breeding purposes
