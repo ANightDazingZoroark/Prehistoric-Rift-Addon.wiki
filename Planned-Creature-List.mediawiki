@@ -266,3 +266,4 @@ Includes above mobs that spawn in End, along with variants of following normal o
 *Ultimasaurus
 *Hydra
 *Potato Mammoth <s>im looking at you gav</s>
+*Bee Rex
