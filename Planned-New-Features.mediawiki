@@ -45,6 +45,9 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 *Yi qui nest
 **A large nest Yi qui will only spawn in
 **Full of toxic waste and stuff
+*Altar
+**Can be found in random parts of the world
+**Can be used to summon bosses
 
 =Guns and other weaponry=
 Yep. They're powered by the aforementioned energy shards
