@@ -34,9 +34,6 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 **lots of prismarine, kronosauruses, and guardians
 
 =Structures=
-*Abandoned Laboratories
-**Sort of like dungeons
-**Will contain failed species, scientists, and free loot
 *Beaver Dams
 **Full of Casteroides and various kinds of wood
 *Purlovia Burrow
@@ -48,6 +45,10 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 *Altar
 **Can be found in random parts of the world
 **Can be used to summon bosses
+*Laboratories
+**Full of hybrids, scientists, and other strange equipment
+*Abandoned Laboratories
+**Full of spiders, cobwebs, and failed specimens
 
 =Guns and other weaponry=
 Yep. They're powered by the aforementioned energy shards
