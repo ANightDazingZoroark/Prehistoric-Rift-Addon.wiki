@@ -44,7 +44,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Protoceratops (desert, savanna, badlands)
 *Rugops (the end)
 *Spinosaurus (swamp, river, beach)
-**aquatic + land monster
+**Hangs out in water most of the time
+**Has electroreception to detect anything it finds in the water
 *Stegosaurus (plains, sparse forest, forest)
 **deals lots o damage
 *Stenonychosaurus (forest)
@@ -94,11 +95,19 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Kaprosuchus (swamp)
 **grabs players and continuously damages them
 *Liopluerodon (warm ocean, lukewarm ocean)
+**If attacked in the wild, will emit a spell that grants slowness and mining fatigue
+**Can be tamed with Hearts of the Sea
+**When right clicked with command staff, will emit a spell that grants anything around it Conduit Power
+**When ridden and right clicked with command staff, can emit a spell that grants a random negative effect on all surrounding mobs
 *Megalania (desert, savanna, badlands)
 **poison bite
 **can leave a 5 x 5 acid puddle to damage and corrode armor
 *Mosasaurus (lukewarm ocean, ocean)
-**carries chests, turrets, and players near surface
+**When tamed, can have a submarine-like base built on it
+**This base has the ff:
+***Chest
+***Radar system
+***Torpedo launching system
 *Plesiosaurus (swamp, river)
 *Prognathodon (the end)
 *Pteranadon (plains, jungle, beach, mountain)
@@ -140,7 +149,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can throw rider into le sky
 **Eats bamboo
 *Livyatan (cold ocean)
-**knockback anything in front of it
+**Swallows anything that's unlucky to pass by it
 *Megaloceros(snowy tundra, mountains, giant tree taiga)
 *Megatherium (snowy taiga, taiga, giant tree taiga)
 **turns blocks in a 3 x 3 area and 8 blocks high into a weapon; the structure it used gets destroyed
@@ -171,11 +180,14 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **charge attack does more damage to mobs than the trike's
 
 =Fish=
-*Coelacanth (swamp, warm ocean, lukewarm ocean)
+*Coelacanth (warm ocean, lukewarm ocean)
+**Dont eat them, they're bad for your health
 *Dunkelosteous (deep lukewarm ocean, deep ocean)
 **break stuff underwater
 *Leedsichthys (lukewarm ocean, ocean)
 *Megalodon (warm ocean, lukewarm ocean, ocean)
+**Swim in the deeper parts of the ocean
+**Doesn't give a fuck about most stuff
 *Onchopristis (swamp)
 *Xiphactinus (warm ocean)
 
@@ -265,5 +277,4 @@ Includes above mobs that spawn in End, along with variants of following normal o
 =Bosses=
 *Ultimasaurus
 *Hydra
-*Potato Mammoth <s>im looking at you gav</s>
 *Bee Rex
