@@ -275,7 +275,7 @@ Includes above mobs that spawn in End, along with variants of following normal o
 *Livyatan
 
 =Fungal Infected=
-Dinos that have been infected with some kind of fungus that has corrupted them. Includes the ff:
+Dinos that have been infected with some kind of fungus that has zombified them. Includes the ff:
 *Hatzegopteryx
 *Carnotaurus
 *Corythosaurus
