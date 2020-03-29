@@ -26,8 +26,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **break stuff on land
 **slow, not a lot of health, and lots o damage
 *Gorgosaurus (the nether)
-*Lythronax (plains, mountain, savanna, badlands)
-**can roar to grant regeneration, absorption, resistance, and fire protection to all mobs near it
+*Lythronax (volcano biomes)
+**Can manipulate metals such as iron and gold
 *Monolophosaurus (desert, savanna, badlands)
 **frills and rapid firing of quills (up to 50 before regenerating)
 *Oviraptor (plains, sparse forest, jungle, jungle, taiga, giant tree taiga)
