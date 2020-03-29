@@ -29,9 +29,12 @@ This page will be about the new features that will be added by the addon (beside
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
 *Volcanoes
 **Lots of lava, magma, and obsidian
-**Full of cristatusauruses and magma cubes
-*Prismarine chasm
+**Full of cristatusauruses, lythronaxes, purlovias, and magma cubes
+*Prismarine Chasm
 **lots of prismarine, kronosauruses, and guardians
+*Granite Valley
+**a variant of the plains valley where patches of granite and diorite can be found
+**has a few tall trees
 
 =Structures=
 *Beaver Dams
