@@ -69,6 +69,11 @@ Yep. They're powered by the aforementioned energy shards
 **Use this to craft guns
 *Summoning Stand
 **Can be used to conjure creatures with sufficient amount of tribute items
+*Specimen Infuser
+**Is required to make hybrids
+**Place two tribute items in the machine to create one
+*Mob-Energy Spectrometer
+**Inserting certain items in it will summon a boss
 
 =Others=
 *Nests
