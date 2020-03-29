@@ -18,9 +18,6 @@ This page will be about the new features that will be added by the addon (beside
 *Custom Saddles
 **Will have chests attached to them
 **Different saddles fit different dinos
-*Meals
-**Can boost growth of creatures
-**Come in different kinds, and their effectiveness depends on creature to creature
 *Creature Armor
 **Yes its horse armor but for stuff that are not horses
 **Come in different kinds
