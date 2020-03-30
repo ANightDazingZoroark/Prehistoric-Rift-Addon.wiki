@@ -51,7 +51,7 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 **Full of spiders, cobwebs, and failed specimens
 
 =Guns and other weaponry=
-Yep. They're powered by the aforementioned energy shards
+Yep
 *Pistol
 *Semi Automatic Rifle
 *Shotgun
@@ -63,8 +63,6 @@ Yep. They're powered by the aforementioned energy shards
 *Flashbang
 
 =Blocks=
-*Energy Generator
-**Can generate energy shards to make more advanced stuff
 *Gunsmith
 **Use this to craft guns
 *Summoning Stand
