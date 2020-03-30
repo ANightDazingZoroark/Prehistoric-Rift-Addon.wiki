@@ -14,6 +14,6 @@ Yes this exists
 ==Mushroom Islands==
 *Spore particles and other suspicious plants/fungi are found here and there
 
-=Swamp=
+==Swamp==
 *More water
 *Various suspicious plants here and there
