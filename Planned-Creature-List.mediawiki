@@ -13,6 +13,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Carnotaurus (plains, snowy tundra)
 *Corythosaurus
 *Cristatusaurus (volcanoes)
+**Can swim in lava and fire lavaballs
+**Can smelt ores like a blast furnace
+*Cryolophosaurus (ice spikes)
+**Can turn water into ice and fire an ice beam to freeze anything it hits
 *Dakotaraptor (the end)
 **Can teleport and climb up walls
 *Dromeasaurus (the nether)
@@ -26,6 +30,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **break stuff on land
 **slow, not a lot of health, and lots o damage
 *Gorgosaurus (the nether)
+**Found in soulsand valleys
+**Emits an irritating static sound and casts blindness & nausea on its targets
 *Lythronax (volcano biomes)
 **Can manipulate metals such as iron and gold
 *Monolophosaurus (desert, savanna, badlands)
@@ -43,6 +49,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Said pouch can be utilized by the player
 *Protoceratops (desert, savanna, badlands)
 *Rugops (the end)
+**Can teleport its targets so that they will be closer to it
 *Spinosaurus (swamp, river, beach)
 **Hangs out in water most of the time
 **Has electroreception to detect anything it finds in the water
@@ -111,6 +118,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 ***Torpedo launching system
 *Plesiosaurus (swamp, river)
 *Prognathodon (the end)
+**Floats around aimlessly in the end
+**Can be mounted like any other flyer
 *Pteranadon (plains, jungle, beach, mountain)
 **ridable
 **flying
@@ -118,10 +127,13 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **carries chests, turrets, and players while in air
 **slow
 *Rhamphorhynchus (the nether)
+**found in nether wastes
+**Emerges from lava to spit fire at targets
 *Sarcosuchus (swamp)
 *Scutosaurus
 **Can carry potions, water, and lava within their shells
 *Titanophoneus (the nether)
+**Found in warped forests and crimson forests
 *Tylosaurus (warm ocean, lukewarm ocean, ocean)
 **raptors but underwater
 
@@ -162,6 +174,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Phiomia (plains, forest, dark forest, sparse forest, jungle, taiga, giant tree taiga, savanna)
 **can boost EXP gain
 *Pristerognathus (the nether)
+**Found in warped forests and crimson forests
+**Wild Pristerognathuses can zombify any Hoglin or Piglin they attack
+**If tamed, they can siphon the stuff from Piglins that they would normally return for gold
 *Protocoptodon (snowy tundra, snowy taiga, savanna, badlands)
 **can do lots of knockback but no damage
 **jumps fast
@@ -172,13 +187,13 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Quagga (plains, snowy tundra, savanna)
 **same speed as horse but can jump higher
 *Smilodon (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
-**the fangs are now shorter and have spikes lined up on the back that point upward
+**the fangs are now shorter and have spikes lined up on the back that point upward, allowing for it to apply a bleeding effect on its targets
 *Wooly Mammoth (snowy tundra)
 **stab attack
 **frost breath that immobolizes anything in front of it
 **stone edge that can damage anything in a 3 x 8 area in front of it
 *Wooly Rhino (snowy tundra, snowy taiga)
-**charge attack does more damage to mobs than the trike's
+**charge attack that instakills anything it hits
 
 =Fish=
 *Coelacanth (warm ocean, lukewarm ocean)
@@ -186,6 +201,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Dunkelosteous (deep lukewarm ocean, deep ocean)
 **break stuff underwater
 *Leedsichthys (lukewarm ocean, ocean)
+**Drop a kind of meat that is very nutritious
 *Megalodon (warm ocean, lukewarm ocean, ocean)
 **Swim in the deeper parts of the ocean
 **Doesn't give a fuck about most stuff
@@ -222,7 +238,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Lepospondyli (the end)
 *Prionosuchus (swamp, river, warm ocean, lukewarm ocean)
 
-=Arthropods=
+=Invertebrates=
 *Anomalocaris (swamp, deep lukewarm ocean, deep ocean)
 **is invisible until it attacks
 **when tamed and ridden, it can make the rider invisible as well
@@ -240,7 +256,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **can do lots of damage and poison
 *Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
 *Tusoteuthis (deep lukewarm ocean, deep ocean)
-*Websteroprion 
+*Websteroprion
+**Underwater deathworm
 
 =Hybrids=
 *Stegoceratops (stego + trike)
