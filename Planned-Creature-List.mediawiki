@@ -134,6 +134,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can carry potions, water, and lava within their shells
 *Titanophoneus (the nether)
 **Found in warped forests and crimson forests
+**Has explosive balls of fungi it can launch from its back (up to 3 balls)
+**These balls can stun anything they hit
+**Once they run out, it has to recharge
 *Tylosaurus (warm ocean, lukewarm ocean, ocean)
 **raptors but underwater
 
@@ -205,12 +208,15 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Megalodon (warm ocean, lukewarm ocean, ocean)
 **Swim in the deeper parts of the ocean
 **Doesn't give a fuck about most stuff
+**Can instakill, but cannot be made sittable
+**If tied for too long, will die
 *Onchopristis (swamp)
 *Xiphactinus (warm ocean)
 
 =Birds=
 *Alexornis (almost anywhere)
 *Argentavis (dark forest, snowy taiga, mountain, taiga, giant tree taiga)
+**giant vultures that feast upon dead bodies
 **flyable
 **can do divebomb
 *Avisaurus
@@ -227,6 +233,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Neuquenornis
 *Parapengornis
 *Terror Bird (plains, snowy tundra)
+**Runs very fast
+**Can enter an aggression mode that allows it to topple over whatever it will run into and attack it aggressively
 
 =Amphibians=
 *Beelzebufo (swamp)
