@@ -27,11 +27,14 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 *Volcanoes
 **Lots of lava, magma, and obsidian
 **Full of cristatusauruses, lythronaxes, purlovias, and magma cubes
+**Rich in diamonds, coal, and oil
 *Prismarine Chasm
 **lots of prismarine, kronosauruses, and guardians
 *Granite Valley
 **a variant of the plains valley where patches of granite and diorite can be found
 **has a few tall trees
+*Deep Seafloor
+*Lots of Websteroprions, Anglerfish, scary plants, and other stuff you would rather not be with
 
 =Structures=
 *Beaver Dams
@@ -49,6 +52,8 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 **Full of hybrids, scientists, and other strange equipment
 *Abandoned Laboratories
 **Full of spiders, cobwebs, and failed specimens
+*Spider Dens
+**Yes, lots of spiders, cobwebs, and treasure
 
 =Guns and other weaponry=
 Yep
@@ -62,16 +67,24 @@ Yep
 *Flame Bomb
 *Flashbang
 
-=Blocks=
+=Technology Stuff=
+*Pumpjack
+**Collects oil for you from the ground
+**Will slowly run out over time
 *Gunsmith
 **Use this to craft guns
-*Summoning Stand
-**Can be used to conjure creatures with sufficient amount of tribute items
+*Mob Summoner
+**Can be used to summon creatures with sufficient amount of tribute items
 *Specimen Infuser
 **Is required to make hybrids
 **Place two tribute items in the machine to create one
 *Mob-Energy Spectrometer
 **Inserting certain items in it will summon a boss
+*Turret
+**When activated with a remote, will shoot anything except for its owner
+*Incubator
+**Keeps eggs warm
+**If left unattended for too long, the eggs get cooked
 
 =Others=
 *Nests
@@ -81,5 +94,7 @@ Yep
 **Will be laid by whatever the hell can lay eggs
 **If player is in a 7 x 7 range within them, the baby is automatically tamed to them
 **Breeding can also make eggs
+*Oil
+**Required to power the technology related stuff
 *Texture changes
 *Difficulty scaling
