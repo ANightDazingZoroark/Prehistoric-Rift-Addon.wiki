@@ -199,6 +199,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **charge attack that instakills anything it hits
 
 =Fish=
+*Anglerfish
+**Scary thing from the deep sea
+**Can illuminate an area surrounding it
 *Coelacanth (warm ocean, lukewarm ocean)
 **Dont eat them, they're bad for your health
 *Dunkelosteous (deep lukewarm ocean, deep ocean)
