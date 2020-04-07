@@ -96,5 +96,6 @@ Yep
 **Breeding can also make eggs
 *Oil
 **Required to power the technology related stuff
-*Texture changes
+*Hadrosaur Wagon
+**Can be attached to hadrosaurs like horses in real life
 *Difficulty scaling
