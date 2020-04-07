@@ -102,6 +102,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Kaprosuchus (swamp)
 **grabs players and continuously damages them
 *Kronosaurus
+**Feeds on prismarine to power its electrical charges
 *Liopluerodon (warm ocean, lukewarm ocean)
 **If attacked in the wild, will emit a spell that grants slowness and mining fatigue
 **Can be tamed with Hearts of the Sea
