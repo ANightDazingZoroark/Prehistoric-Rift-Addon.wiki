@@ -117,6 +117,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 ***Chest
 ***Radar system
 ***Torpedo launching system
+*Palaeophis
+**Sea snake yeet
 *Plesiosaurus (swamp, river)
 *Prognathodon (the end)
 **Floats around aimlessly in the end
@@ -133,6 +135,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Sarcosuchus (swamp)
 *Scutosaurus
 **Can carry potions, water, and lava within their shells
+*Titanoboa (swamp)
+**Emerges from the waters to say fuck you and choke you to death
 *Titanophoneus (the nether)
 **Found in warped forests and crimson forests
 **Has explosive balls of fungi it can launch from its back (up to 3 balls)
