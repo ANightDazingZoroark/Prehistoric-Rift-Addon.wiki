@@ -5,3 +5,4 @@ because why not
 *Spiders can now shoot webs at their targets
 *Skeletons may have trumpets and other kinds of horns to startle/lure in mobs
 *Pillagers and Piglins will utilize tamed mobs and ride them
+*Bats can drain health from players and other mobs when hungry
