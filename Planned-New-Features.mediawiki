@@ -21,6 +21,10 @@ This page will be about the new features that will be added by the addon (beside
 *Chitin
 **Dropped by arthropods (spiders, silverfish, arthropluera, etc)
 **can be used to make bandages which heal the player and stop the bleeding status effect
+*Tent
+**Can be placed in overworld
+**Allows you to skip the night on the go
+**Does not reset spawn point
 
 =Biomes=
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
@@ -85,6 +89,10 @@ Yep
 *Incubator
 **Keeps eggs warm
 **If left unattended for too long, the eggs get cooked
+*Electric Fencing
+**Allows you to make an electric fence system to keep most mobs away
+*Electric Fence Post
+**Keeps the fencing together
 
 =Others=
 *Nests
