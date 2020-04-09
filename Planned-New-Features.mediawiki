@@ -15,12 +15,12 @@ This page will be about the new features that will be added by the addon (beside
 **Can be turned into feathers
 *Tribute Items
 **Every new mob will drop their own tribute item
-*Custom Saddles
-**Will have chests attached to them
-**Different saddles fit different dinos
 *Creature Armor
 **Yes its horse armor but for stuff that are not horses
 **Come in different kinds
+*Chitin
+**Dropped by arthropods (spiders, silverfish, arthropluera, etc)
+**can be used to make bandages which heal the player and stop the bleeding status effect
 
 =Biomes=
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
