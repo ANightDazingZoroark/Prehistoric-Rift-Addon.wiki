@@ -4,6 +4,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **lots o knockback
 **lots of health
 **somewhat ok damage
+**can smash stone with its club
 *Apatosaurus (forest, sparse forest, beach)
 **destroys anything that is of a lower toughness than iron
 **carries chests, turrets, and players
@@ -11,6 +12,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **good luck
 **carries chests, furnaces, crafting tables, brewing stands, farms, turrets, and many players
 *Carnotaurus (plains, snowy tundra)
+**can rush at certain mobs to pick them up and gobble them up
+**for anything that it cannot instakill, it instead just rams into them
 *Corythosaurus
 *Cristatusaurus (volcanoes)
 **Can swim in lava and fire lavaballs
@@ -20,6 +23,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Dakotaraptor (the end)
 **Can teleport and climb up walls
 *Dromeasaurus (the nether)
+**found in nether wastes and basalt deltas
 **Is capable of climbing walls and even gliding
 *Dilophosaurus (plains, forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
 **frills and poison + blinding spit
@@ -39,11 +43,13 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Oviraptor (plains, sparse forest, jungle, jungle, taiga, giant tree taiga)
 **raids your crops and kills your livestock
 *Pachycephalosaurus (plains, forest, dark forest, jungle, taiga)
+**small angry bois
 **destroys anything up to iron strength with charge attack
 **charge attack can also damage players and knock them off
 **can't move after 5 charges before usable again; gets damaged after it hits its target
 *Pachyrhinosaurus (snowy tundra, ice spikes, snowy taiga, snowy beach, mountain)
 *Parasaurolophus (plains, forest, dark forest, sparse forest, beach, taiga, giant tree taiga)
+**can use the horn to agrravate mobs around it and call other parasaurs
 *Pelecanmimus
 **Has a pouch in it's lower jaw that can hold fish
 **Said pouch can be utilized by the player
@@ -64,7 +70,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **has a charge attack and a simple stab attack
 *Tyrannosaurus (plains, sparse forest, mountains)
 **what else
-**can roar to scare off most mobs around it
+**can roar to knock back surrounding mobs and destroy blocks weaker than cobble
 *Utahraptor (plains, forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
 **climb walls
 **can pounce onto any mob to rape them
@@ -86,7 +92,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Cearadactylus (the end)
 **emerges from the void just to spit dragon breath
 *Dimorphodon (swamp, jungle, beach)
-**spectating
+**can have a camera attached to it so that you can use it as some sort of spy drone
 *Dinilysia
 **Hides in the ground, and attacks when approached
 **Can give bad poison to its targets
@@ -96,9 +102,11 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Elasmosaurus (warm ocean, lukewarm ocean, ocean)
 **strangle up stuff in water
 *Eryops (the nether)
-**Found in nether wastes
+**Found in nether wastes and basalt deltas
 **If given treats, will dive down and deliver ancient debris to the player
 *Hatzegopteryx (ocean)
+**Can summon a harsh storm to screw with the player
+**May be either a windstorm to blow away the player or a lightning strike
 *Kaprosuchus (swamp)
 **grabs players and continuously damages them
 *Kronosaurus
@@ -114,9 +122,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Mosasaurus (lukewarm ocean, ocean)
 **When tamed, can have a submarine-like base built on it
 **This base has the ff:
-***Chest
+***Storage system
 ***Radar system
 ***Torpedo launching system
+***A passenger area
 *Palaeophis
 **Sea snake yeet
 *Plesiosaurus (swamp, river)
@@ -127,10 +136,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **ridable
 **flying
 *Quetzalcoatlus (plains, mountains, desert, savanna, badlands)
-**carries chests, turrets, and players while in air
+**carries chests and players while in air
 **slow
 *Rhamphorhynchus (the nether)
-**found in nether wastes
+**found in nether wastes and basalt deltas
 **Emerges from lava to spit fire at targets
 *Sarcosuchus (swamp)
 *Scutosaurus
@@ -148,12 +157,18 @@ This is the master list of mobs that will be added to the addon. Please note tha
 =Mammals=
 *Aegyptopithecus (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
 *Amphicyon (the end)
+**can run over air but cannot stand on it
 *Camelops (desert, badlands)
 **llama clone but for deserts oof
 *Castoroides (swamp, river)
 **chops down trees and converts them into planks
 *Cave Bear (snowy tundra, snowy taiga, taiga, giant tree taiga)
+**Will kill you instantly when provoked
+**Can climb certain surfaces
+**Can collect honey from hives
+**Immune to bee stings
 *Chalicotherium (snowy taiga, taiga, giant tree taiga)
+**Can turn blocks in front of it into a projectile it will throw at its targets
 *Desmostylus
 **Giant hippos that aren't really hippos
 *Dimetrodon(swamp, desert, badlands)
@@ -164,6 +179,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **if tamed and it's nighttime, can turn into a werewolf and has more enhanced abilities
 *Doediecurus (plains, mountains, snowy taiga, taiga, giant tree taiga)
 *Entelodon (forest, dark forest, sparse forest, desert, badlands)
+**can sniff out mobs
+**very fast and somewhat tanky
+**can dig holes and destroy stone
 *Gigantopithecus(bamboo forest)
 **Bigfoot aaaa
 **Destroys anything below iron strength
@@ -173,7 +191,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Swallows anything that's unlucky to pass by it
 *Megaloceros(snowy tundra, mountains, giant tree taiga)
 *Megatherium (snowy taiga, taiga, giant tree taiga)
-**turns blocks in a 3 x 3 area and 8 blocks high into a weapon; the structure it used gets destroyed
+**turns blocks in a certain area into a weapon; the structure it used gets destroyed
 *Moschops (forest, dark forest, sparse forest, jungle, desert, savanna, badlands)
 *Palaeocastor
 **May spawn upon breaking naturally generated grass blocks or stone
@@ -196,12 +214,14 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **same speed as horse but can jump higher
 *Smilodon (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
 **the fangs are now shorter and have spikes lined up on the back that point upward, allowing for it to apply a bleeding effect on its targets
+*Thylacine
 *Wooly Mammoth (snowy tundra)
 **stab attack
 **frost breath that immobolizes anything in front of it
 **stone edge that can damage anything in a 3 x 8 area in front of it
 *Wooly Rhino (snowy tundra, snowy taiga)
 **charge attack that instakills anything it hits
+*Zygomaturus
 
 =Fish=
 *Anglerfish
@@ -212,7 +232,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Dunkelosteous (deep lukewarm ocean, deep ocean)
 **break stuff underwater
 *Leedsichthys (lukewarm ocean, ocean)
-**Drop a kind of meat that is very nutritious
+**Drops a kind of meat that is very nutritious
 *Megalodon (warm ocean, lukewarm ocean, ocean)
 **Swim in the deeper parts of the ocean
 **Doesn't give a fuck about most stuff
@@ -228,8 +248,18 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **flyable
 **can do divebomb
 *Avisaurus
-*Cathayornis
-*Enantiophoenix
+*Cathayornis (volcanoes)
+**literal fucking phoenixes
+**will only spawn in cathayornis nests
+**can create a heat wave that sets surrounding mobs on fire
+**feeds of magma cream
+**can cook food like a furnace
+**cannot be bred
+**upon death, will turn into ashes that it will respawn from after 5 minutes
+*Enantiophoenix (jungles)
+**can collect sap from trees
+**turns this sap into a weapon it can use to temporarily immobolize victims
+**big and rideable
 *Kairuku (beach, snowy beach)
 **penguins
 **can farm fish and other forms of loot
@@ -250,7 +280,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **uses long tongue to grab players
 *Diplocaulus (swamp, river)
 **provides infinite oxygen if ridden
-*Koolasuchus
+*Koolasuchus (cold oceans)
 *Lepospondyli (the end)
 *Prionosuchus (swamp, river, warm ocean, lukewarm ocean)
 
@@ -267,10 +297,13 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Meganeura (swamp)
 **swarm the living shit out of anything if attacked
 *Nautilus (swamp, warm ocean, lukewarm ocean, ocean)
-*Opabinia (river, warm occean)
+**drops nautilus shells because yes
+*Opabinia (river, warm ocean)
+**use their trunk to grab stuff and gobble them up
 *Pulmonoscorpius (dark forest, swamp)
 **can do lots of damage and poison
 *Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
+**boring water bugs
 *Tusoteuthis (deep lukewarm ocean, deep ocean)
 *Websteroprion
 **Underwater deathworm
@@ -283,20 +316,28 @@ This is the master list of mobs that will be added to the addon. Please note tha
 
 =Nether Corrupted=
 Includes above mobs that spawn in the Nether, along with variants of following normal ones
-*Spinosaurus
+*Spinosaurus (nether wastes and basalt deltas)
+**typically swim in the lava oceans to hunt striders and eryops
+*Pteranadon (soulsand valleys)
+**will hunt players
 *Utahraptor
-*Tyrannosaurus
-*Kaprosuchus
-*Purlovia
-*Parasaurolophus
-*Corythosaurus
-*Stegosaurus
-*Triceratops
-*Cave Bear
+**found in nether fortresses
+**are withered, and will afflict anything they hit with wither
+*Tyrannosaurus (soulsand valley)
+*Kaprosuchus (nether wastes and basalt deltas)
+*Purlovia (basalt deltas)
+*Parasaurolophus (crimson forests and warped forests)
+*Corythosaurus (crimson forests and warped forests)
+*Stegosaurus (nether wastes, crimson forests, and warped forests)
+*Triceratops (nether wastes, crimson forests, and warped forests)
+*Cave Bear (nether wastes)
+*Dilophosaurus (crimson forests and warped forests)
+**Can spit some sort of fungal mixture to blind targets
 
 =End Blacklight=
 Includes above mobs that spawn in End, along with variants of following normal ones
 *Mosasaurus
+**Can float in the air yay
 *Scutosaurus
 *Pteranadon
 *Utahraptor
@@ -307,6 +348,8 @@ Includes above mobs that spawn in End, along with variants of following normal o
 *Ankylosaurus
 *Phiomia
 *Livyatan
+**Can float in the air
+*Monolophosaurus
 
 =Fungal Infected=
 Dinos that have been infected with some kind of fungus that has zombified them. Includes the ff:
