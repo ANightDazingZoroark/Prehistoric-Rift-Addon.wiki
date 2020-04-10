@@ -280,8 +280,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **uses long tongue to grab players
 *Diplocaulus (swamp, river)
 **provides infinite oxygen if ridden
+*Hyloplesion (the end)
+**fly themselves to their targets to make an explosion
 *Koolasuchus (cold oceans)
-*Lepospondyli (the end)
 *Prionosuchus (swamp, river, warm ocean, lukewarm ocean)
 
 =Invertebrates=
