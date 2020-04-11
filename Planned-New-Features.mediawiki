@@ -70,6 +70,7 @@ Yep
 *Grenade
 *Flame Bomb
 *Flashbang
+*Electric Prod
 
 =Technology Stuff=
 *Pumpjack
