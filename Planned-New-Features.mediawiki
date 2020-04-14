@@ -30,7 +30,7 @@ This page will be about the new features that will be added by the addon (beside
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
 *Volcanoes
 **Lots of lava, magma, and obsidian
-**Full of cristatusauruses, lythronaxes, purlovias, and magma cubes
+**Full of cristatusauruses, lythronaxes, cathayornises, purlovias, and magma cubes
 **Rich in diamonds, coal, and oil
 *Prismarine Chasm
 **lots of prismarine, kronosauruses, and guardians
@@ -94,6 +94,8 @@ Yep
 **Allows you to make an electric fence system to keep most mobs away
 *Electric Fence Post
 **Keeps the fencing together
+*Tool Infuser
+**Allows you to craft tools with tribute items from certain mobs
 
 =Others=
 *Nests
