@@ -97,6 +97,31 @@ Yep
 *Tool Infuser
 **Allows you to craft tools with tribute items from certain mobs
 
+=Furniture=
+Crafted in the furniture smith. Requires blueprints, which can either be crafted or obtained in chests in the wild
+==Craftable==
+*Wooden Chair
+*Wooden Table
+*Dinosaur Gate
+*Wooden Cabinet
+*Wooden Bench
+*Wooden Toilet
+*Wooden Cage
+*Wooden Sofa
+*Wooden Mailbox
+==Traded from villagers==
+*Plastic Chair
+*Plastic Table
+*Plastic Cabinet
+*Plastic Bench
+*Plastic Mailbox
+*Refrigerator
+*Iron Cage
+*Comfy Sofa
+==Found in chests==
+*Vault
+*Large Iron Cage
+
 =Others=
 *Nests
 **Will spawn randomly throughout the world containing eggs
@@ -106,7 +131,7 @@ Yep
 **If player is in a 7 x 7 range within them, the baby is automatically tamed to them
 **Breeding can also make eggs
 *Oil
-**Required to power the technology related stuff
+**Required to power the technology related stuff and make plastic furniture
 *Hadrosaur Wagon
 **Can be attached to hadrosaurs like horses in real life
 *Difficulty scaling
