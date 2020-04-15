@@ -1,8 +1,8 @@
 because why not
 
 ==Vanilla Mobs==
-*Vanilla animals will run away from carnivorous mobs
+*Vanilla animals will run away from predators
 *Spiders can now shoot webs at their targets
 *Skeletons may have trumpets and other kinds of horns to startle/lure in mobs
-*Pillagers and Piglins will utilize tamed mobs and ride them
-*Bats can drain health from players and other mobs when hungry
+*Illagers and Piglins will utilize tamed mobs and ride them
+*Villages are now defended by the mobs of the addon and guards
