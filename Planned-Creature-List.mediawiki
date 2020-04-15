@@ -380,3 +380,11 @@ Dinos that have been infected with some kind of fungus that has zombified them. 
 *Ultimasaurus
 *Hydra
 *Bee Rex
+
+=Others=
+*Dino Tamer Villager
+**Can be found riding a mob of some sort
+**You can get treats and maybe even weapons from them in exchange for emeralds
+*Pitcher Plant
+**Found in jungles
+**If you're too unlucky to fall into them you'll die
