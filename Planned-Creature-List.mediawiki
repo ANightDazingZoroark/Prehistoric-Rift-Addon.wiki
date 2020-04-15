@@ -136,6 +136,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 ***A passenger area
 *Palaeophis
 **Sea snake yeet
+**Can ride on the players shoulder
+**While riding the player it will give poison to whatever the player is attacking
 *Plesiosaurus (swamp, river)
 *Prognathodon (the end)
 **Floats around aimlessly in the end
@@ -164,8 +166,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 
 =Mammals=
 *Aegyptopithecus (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
-**Can ride on your shoulder
 **When aggravated, will throw poop at the target then run away
+**Can ride on your shoulder
+**When riding on the players shoulder it can throw poop at anything the player attacks
 *Amphicyon (the end)
 **can run over air but cannot stand on it
 *Camelops (desert, badlands)
@@ -227,7 +230,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **same speed as horse but can jump higher
 *Smilodon (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
 **the fangs are now shorter and have spikes lined up on the back that point upward, allowing for it to apply a bleeding effect on its targets
-*Thylacine
+*Thylacine (forests)
+**is nocturnal
+**too small to be ridden
+**alerts the player of the presence of other mobs
 *Wooly Mammoth (snowy tundra)
 **stab attack
 **frost breath that immobolizes anything in front of it
@@ -262,7 +268,6 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **giant vultures that feast upon dead bodies
 **flyable
 **can do divebomb
-*Avisaurus
 *Cathayornis (volcanoes)
 **literal fucking phoenixes
 **will only spawn in cathayornis nests
@@ -281,10 +286,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Laughing Owl (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
 **nocturnal
 **when disturbed, will run and catch the attention of other mobs via a loud hoot
-*Longipteryx
-*Moa (sparse forest)
-*Neuquenornis
-*Parapengornis
+*Moa
 *Terror Bird (plains, snowy tundra)
 **Runs very fast
 **Can enter an aggression mode that allows it to topple over whatever it will run into and attack it aggressively
