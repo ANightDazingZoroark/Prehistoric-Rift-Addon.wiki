@@ -11,6 +11,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Argentinosaurus
 **good luck
 **carries chests, furnaces, crafting tables, brewing stands, farms, turrets, and many players
+*Brontosaurus
+**Found in the swamps mostly submerged in water
 *Carnotaurus (plains, snowy tundra)
 **can rush at certain mobs to pick them up and gobble them up
 **for anything that it cannot instakill, it instead just rams into them
@@ -31,8 +33,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Gallimimus (plains)
 **faster than horse but can't jump
 *Giganotosaurus (dark forest, sparse forest, giant tree taiga)
-**break stuff on land
-**slow, not a lot of health, and lots o damage
+**is initially slow and weak when at full health
+**for every 10 points of health lost, it becomes more powerful, and will eventually become able to break things weaker than iron
 *Gorgosaurus (the nether)
 **Found in soulsand valleys
 **Emits an irritating static sound and casts blindness & nausea on its targets
@@ -56,6 +58,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Protoceratops (desert, savanna, badlands)
 *Rugops (the end)
 **Can teleport its targets so that they will be closer to it
+*Scolosaurus
+**Found underground feeding on crystals
+**Can explode when threatened
 *Spinosaurus (swamp, river, beach)
 **Hangs out in water most of the time
 **Has electroreception to detect anything it finds in the water
@@ -71,6 +76,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Tyrannosaurus (plains, sparse forest, mountains)
 **what else
 **can roar to knock back surrounding mobs and destroy blocks weaker than cobble
+*Unenlagia
+**Found underground
+**Becomes invisible in dark places
 *Utahraptor (plains, forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
 **climb walls
 **can pounce onto any mob to rape them
@@ -156,6 +164,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 
 =Mammals=
 *Aegyptopithecus (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
+**Can ride on your shoulder
+**When aggravated, will throw poop at the target then run away
 *Amphicyon (the end)
 **can run over air but cannot stand on it
 *Camelops (desert, badlands)
@@ -178,6 +188,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **can sniff out mobs
 **if tamed and it's nighttime, can turn into a werewolf and has more enhanced abilities
 *Doediecurus (plains, mountains, snowy taiga, taiga, giant tree taiga)
+**can hide in its shell to protect itself from predators
 *Entelodon (forest, dark forest, sparse forest, desert, badlands)
 **can sniff out mobs
 **very fast and somewhat tanky
@@ -190,9 +201,11 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Livyatan (cold ocean)
 **Swallows anything that's unlucky to pass by it
 *Megaloceros(snowy tundra, mountains, giant tree taiga)
+**Attacks anything it perceives as dangerous
 *Megatherium (snowy taiga, taiga, giant tree taiga)
 **turns blocks in a certain area into a weapon; the structure it used gets destroyed
 *Moschops (forest, dark forest, sparse forest, jungle, desert, savanna, badlands)
+**if fed, they will eventually give out exp
 *Palaeocastor
 **May spawn upon breaking naturally generated grass blocks or stone
 **If it's from stone, it may drop an ore
@@ -209,7 +222,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Purlovia (underground)
 **mine up stone and ores efficiently
 **can climp up walls and ceilings
-**feeds on ores
+**feeds on gems and ores
 *Quagga (plains, snowy tundra, savanna)
 **same speed as horse but can jump higher
 *Smilodon (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
@@ -222,6 +235,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Wooly Rhino (snowy tundra, snowy taiga)
 **charge attack that instakills anything it hits
 *Zygomaturus
+**stupid fat wombat
 
 =Fish=
 *Anglerfish
@@ -230,7 +244,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Coelacanth (warm ocean, lukewarm ocean)
 **Dont eat them, they're bad for your health
 *Dunkelosteous (deep lukewarm ocean, deep ocean)
-**break stuff underwater
+**has a bite force powerful enough to destroy stone
 *Leedsichthys (lukewarm ocean, ocean)
 **Drops a kind of meat that is very nutritious
 *Megalodon (warm ocean, lukewarm ocean, ocean)
@@ -243,6 +257,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 
 =Birds=
 *Alexornis (almost anywhere)
+**casually flies around
 *Argentavis (dark forest, snowy taiga, mountain, taiga, giant tree taiga)
 **giant vultures that feast upon dead bodies
 **flyable
@@ -301,6 +316,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **drops nautilus shells because yes
 *Opabinia (river, warm ocean)
 **use their trunk to grab stuff and gobble them up
+**is immune to negative effects like slowness and poison
 *Pulmonoscorpius (dark forest, swamp)
 **can do lots of damage and poison
 *Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
