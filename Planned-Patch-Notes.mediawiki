@@ -38,12 +38,8 @@
 *Added custom title screen
 *Added Dinopedia
 *Changed some textures
-*Made most vanilla mobs stop spawning
 *Added grass fiber (obtained by destroying grass with hands)
 **Can be used to craft grass string, which acts like good ol' string
-*Added animal meals
-**Can be made in mortar & pestle from treats
-**Used for age boosting
 *Added saltpetre ore
 **Drops saltpetre, meant for making gunpowder
 *Added sulfur ore
