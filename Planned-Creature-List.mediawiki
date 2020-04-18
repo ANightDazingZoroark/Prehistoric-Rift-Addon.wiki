@@ -258,6 +258,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Doesn't give a fuck about most stuff
 **Can instakill, but cannot be made sittable
 **If tied for too long, will die
+*Megapiranha
 *Onchopristis (swamp)
 *Xiphactinus (warm ocean)
 
