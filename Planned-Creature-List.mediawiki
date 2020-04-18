@@ -395,6 +395,7 @@ Dinos that have been infected with some kind of fungus that has zombified them. 
 *Ultimasaurus
 *Hydra
 *Bee Rex
+*Alpharaptor
 
 =Others=
 *Dino Tamer Villager
