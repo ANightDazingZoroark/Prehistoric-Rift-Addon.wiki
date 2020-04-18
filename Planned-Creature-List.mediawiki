@@ -139,6 +139,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can ride on the players shoulder
 **While riding the player it will give poison to whatever the player is attacking
 *Plesiosaurus (swamp, river)
+**can be ridden
+**drains stuff from drowned and turtles
 *Prognathodon (the end)
 **Floats around aimlessly in the end
 **Can be mounted like any other flyer
@@ -152,6 +154,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **found in nether wastes and basalt deltas
 **Emerges from lava to spit fire at targets
 *Sarcosuchus (swamp)
+**scares away piranhas, pufferfish, drowned, and plesiosauruses
 *Scutosaurus
 **Can carry potions, water, and lava within their shells
 *Titanoboa (swamp)
@@ -308,8 +311,14 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **is invisible until it attacks
 **when tamed and ridden, it can make the rider invisible as well
 **drains life from anything it attacks
+*Apthoroblattina
+**giant cockroach found only in the decaying matter in swamps
 *Arthropluera (forest, dark forest, sparse forest, swamp, jungle)
 **horse that can climb
+*Darekia
+**Dragon Wasps
+**Can be found in nests made of paper
+**Are extremely aggressive and will swarm you on sight
 *Eurypterus (lukewarm ocean, ocean)
 *Hallucigenia (deep lukewarm ocean, deep ocean)
 **Can be picked up and thrown as a projectile
@@ -322,6 +331,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **is immune to negative effects like slowness and poison
 *Pulmonoscorpius (dark forest, swamp)
 **can do lots of damage and poison
+*Tick
+**may be spawned when looting dead corpses
+**will attack the player on sight
 *Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
 **boring water bugs
 *Tusoteuthis (deep lukewarm ocean, deep ocean)
