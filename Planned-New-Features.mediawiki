@@ -96,6 +96,8 @@ Yep
 **Keeps the fencing together
 *Tool Infuser
 **Allows you to craft tools with tribute items from certain mobs
+*Dye Extractor
+**Extracts dye from anything that has colored variants
 
 =Furniture=
 Crafted in the furniture smith. Requires blueprints, which can either be crafted or obtained in chests in the wild
