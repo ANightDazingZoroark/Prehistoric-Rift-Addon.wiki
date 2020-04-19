@@ -283,6 +283,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **can cook food like a furnace
 **cannot be bred
 **upon death, will turn into ashes that it will respawn from after 5 minutes
+*Dodo
+**stupid bird
 *Enantiophoenix (jungles)
 **can collect sap from trees
 **turns this sap into a weapon it can use to temporarily immobolize victims
