@@ -16,6 +16,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Carnotaurus (plains, snowy tundra)
 **can rush at certain mobs to pick them up and gobble them up
 **for anything that it cannot instakill, it instead just rams into them
+*Compsugnathus
+**when alone, will flee from practically large mobs
+**when in groups, will attack anything smaller than a player
 *Corythosaurus
 *Cristatusaurus (volcanoes)
 **Can swim in lava and fire lavaballs
