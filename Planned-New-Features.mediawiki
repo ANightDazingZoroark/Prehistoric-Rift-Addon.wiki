@@ -38,7 +38,9 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 **a variant of the plains valley where patches of granite and diorite can be found
 **has a few tall trees
 *Deep Seafloor
-*Lots of Websteroprions, Anglerfish, scary plants, and other stuff you would rather not be with
+**Lots of Websteroprions, Anglerfish, scary plants, and other stuff you would rather not be with
+*Redwood Forests
+**Tall indestructible trees
 
 =Structures=
 *Beaver Dams
