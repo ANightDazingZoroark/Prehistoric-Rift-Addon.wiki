@@ -41,6 +41,8 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 **Lots of Websteroprions, Anglerfish, scary plants, and other stuff you would rather not be with
 *Redwood Forests
 **Tall indestructible trees
+*Cold Deserts
+**basically regular deserts except that its cold and its snowy
 
 =Structures=
 *Beaver Dams
@@ -51,13 +53,18 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 *Yi qui nest
 **A large nest Yi qui will only spawn in
 **Full of toxic waste and stuff
-*Altar
-**Can be found in random parts of the world
-**Can be used to summon bosses
 *Laboratories
-**Full of hybrids, scientists, and other strange equipment
-*Abandoned Laboratories
-**Full of spiders, cobwebs, and failed specimens
+**Full of illager scientists, vindicators, dilos, turrets, and other strange equipment
+**Has a testing area with a Mob-Energy Spectrometer, a Mob Summoner, or a Tool Infuser
+*Underground Laboratories
+**Basically an underground version of the labs
+**Have teleporters that lead to the surface, dorm rooms, storage area, and pillager scientists
+*Aquatic Laboratories
+**Laboratories that look like submarines or underwater facilities
+*Nether Outposts
+**Laboratories based in the nether
+*End Outposts
+**Laboratories based in the end
 *Spider Dens
 **Yes, lots of spiders, cobwebs, and treasure
 
@@ -82,16 +89,12 @@ Yep
 **Use this to craft guns
 *Mob Summoner
 **Can be used to summon creatures with sufficient amount of tribute items
-*Specimen Infuser
-**Is required to make hybrids
-**Place two tribute items in the machine to create one
 *Mob-Energy Spectrometer
 **Inserting certain items in it will summon a boss
 *Turret
 **When activated with a remote, will shoot anything except for its owner
 *Incubator
-**Keeps eggs warm
-**If left unattended for too long, the eggs get cooked
+**Keeps eggs warm to reduce hatch time
 *Electric Fencing
 **Allows you to make an electric fence system to keep most mobs away
 *Electric Fence Post
@@ -124,6 +127,8 @@ Crafted in the furniture smith. Requires blueprints, which can either be crafted
 *Comfy Sofa
 ==Found in chests==
 *Vault
+*Computer
+*Console
 *Large Iron Cage
 
 =Others=
