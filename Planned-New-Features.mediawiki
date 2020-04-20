@@ -25,6 +25,13 @@ This page will be about the new features that will be added by the addon (beside
 **Can be placed in overworld
 **Allows you to skip the night on the go
 **Does not reset spawn point
+*Tool Forge
+**is now required to make the vanilla tools and armor
+**is divided into tiers which sets limits on what kind of stuff you can make
+**can be upgraded with the smithing hammer which can be crafted in it
+*Furniture Smith
+**Required to make furniture
+**Is powered by blueprints
 
 =Biomes=
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
@@ -103,6 +110,8 @@ Yep
 **Allows you to craft tools with tribute items from certain mobs
 *Dye Extractor
 **Extracts dye from anything that has colored variants
+*Dyer
+**is now required to extract dyes from stuff and dye stuff
 
 =Furniture=
 Crafted in the furniture smith. Requires blueprints, which can either be crafted or obtained in chests in the wild
