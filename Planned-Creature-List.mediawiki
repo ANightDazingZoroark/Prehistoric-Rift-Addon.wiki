@@ -191,6 +191,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Desmostylus
 **Giant hippos that aren't really hippos
 *Dimetrodon(swamp, desert, badlands)
+**when in a hot biome, its bites will cause frostbite and will emanate some kind of cold mist
+**when in a cold biome, it will burn anything it bites and will emanate some kind of heat
 *Direwolf (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
 **somewhat bigger than wolves
 **same ai as wolves
@@ -228,6 +230,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Protocoptodon (snowy tundra, snowy taiga, savanna, badlands)
 **can do lots of knockback but no damage
 **jumps fast
+**can collect carrots, potatoes, and beetroot from sand and dirt
 *Purlovia (underground)
 **mine up stone and ores efficiently
 **can climp up walls and ceilings
@@ -342,14 +345,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
 **boring water bugs
 *Tusoteuthis (deep lukewarm ocean, deep ocean)
+**will try to grab anything it deems as food and eat them up in one scoop
+**if attacked, will puff out a blob of ink and swim away
 *Websteroprion
 **Underwater deathworm
-
-=Hybrids=
-*Stegoceratops (stego + trike)
-*Spinosuchus (spino + sarcosuchus)
-*Ankylodon (ankylosaurus + pteranadon)
-*Anomaloscorpius (anomalocaris + pulmonoscorpius)
 
 =Nether Corrupted=
 Includes above mobs that spawn in the Nether, along with variants of following normal ones
