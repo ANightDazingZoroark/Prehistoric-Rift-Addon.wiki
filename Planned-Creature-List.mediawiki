@@ -341,8 +341,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Pulmonoscorpius (dark forest, swamp)
 **can do lots of damage and poison
 *Tick
-**may be spawned when looting dead corpses
-**will attack the player on sight
+**will attach itself to any mob it comes across when it wants to
 *Trilobite (swamp, warm ocean, lukewarm ocean, ocean)
 **boring water bugs
 *Tusoteuthis (deep lukewarm ocean, deep ocean)
