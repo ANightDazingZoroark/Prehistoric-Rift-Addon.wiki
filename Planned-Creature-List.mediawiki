@@ -236,7 +236,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **can climp up walls and ceilings
 **feeds on gems and ores
 *Quagga (plains, snowy tundra, savanna)
-**same speed as horse but can jump higher
+**horse clone
+**can kick mobs to knock them back with a chance to stun them
 *Smilodon (snowy tundra, ice spikes, snowy taiga, taiga, giant tree taiga)
 **the fangs are now shorter and have spikes lined up on the back that point upward, allowing for it to apply a bleeding effect on its targets
 *Thylacine (forests)
