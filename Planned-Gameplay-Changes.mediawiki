@@ -6,3 +6,8 @@ because why not
 *Skeletons may have trumpets and other kinds of horns to startle/lure in mobs
 *Illagers and Piglins will utilize tamed mobs and ride them
 *Villages are now defended by the mobs of the addon and guards
+
+==Crafting==
+===General===
+*campfires can now be made by just throwing a log and a piece of animal fat on the ground
+*tools, armor, flint and steel, saddles, fishing rods, shears, compasses, and clocks must now be crafted in the tool forge
