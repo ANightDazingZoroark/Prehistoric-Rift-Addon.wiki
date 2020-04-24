@@ -1,0 +1,17 @@
+yes this exists
+
+==Gameplay Specific==
+===Peaceful Mode===
+*Is renamed to "lol"
+*All players will die every 5 seconds when turned on because yes
+===Hard Mode===
+*Is renamed to "haha good luck"
+*Being on a full stomach no longer regenerates health
+*Thirst goes down much faster
+
+==Mob Specific==
+===Hard Mode===
+*Is renamed to "haha good luck"
+*Tyrannosaurus and Mosasaurus will destroy armor in a single hit, and, if the player was wearing armor, will leave them at 1hp
+*Attacks from all creatures have a 30% chance for causing bleed effect
+*Creatures that shoot projectiles shoot faster
