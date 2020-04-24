@@ -190,6 +190,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can turn blocks in front of it into a projectile it will throw at its targets
 *Desmostylus
 **Giant hippos that aren't really hippos
+**Can collect kelp and seaweed in large quantities
 *Dimetrodon(swamp, desert, badlands)
 **when in a hot biome, its bites will cause frostbite and will emanate some kind of cold mist
 **when in a cold biome, it will burn anything it bites and will emanate some kind of heat
@@ -409,3 +410,5 @@ Dinos that have been infected with some kind of fungus that has zombified them. 
 *Pitcher Plant
 **Found in jungles
 **If you're too unlucky to fall into them you'll die
+*Shell
+**can be found in beaches and the oceans
