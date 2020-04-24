@@ -32,6 +32,11 @@ This page will be about the new features that will be added by the addon (beside
 *Furniture Smith
 **Required to make furniture
 **Is powered by blueprints
+*Alcoholic Drinks
+**includes beer, vodka, and wine
+**can be made by crushing potatoes (vodka), berries (wine), or wine (beer) in a mortar and pestle and brewing them
+**when the above are drank by a player, will give them strength, nausea, and swiftness
+**can be used to instantly tame creatures but at the cost of having to give them alcoholic drinks every day or else they will die
 
 =Biomes=
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
