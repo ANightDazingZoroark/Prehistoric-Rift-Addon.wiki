@@ -61,6 +61,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Protoceratops (desert, savanna, badlands)
 *Rugops (the end)
 **Can teleport its targets so that they will be closer to it
+*Saurophaganax
+**really hates monsters and bugs to the point where it can instantly genocide them with ease
 *Scolosaurus
 **Found underground feeding on crystals
 **Can explode when threatened
@@ -107,6 +109,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Dinilysia
 **Hides in the ground, and attacks when approached
 **Can give bad poison to its targets
+**can be ridden, and you can hide in the sands while riding this big boi
 *Dsungaripterus (jungle, mountain, desert, savanna, badlands)
 **flyable
 **snipe down enemies from the sky or the walls with a sharp quill
@@ -173,6 +176,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 =Mammals=
 *Aegyptopithecus (forest, dark forest, sparse forest, jungle, taiga, giant tree taiga)
 **When aggravated, will throw poop at the target then run away
+**the poop can make anything it hits blind
 **Can ride on your shoulder
 **When riding on the players shoulder it can throw poop at anything the player attacks
 *Amphicyon (the end)
@@ -244,6 +248,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Thylacine (forests)
 **is nocturnal
 **too small to be ridden
+**can ride up surfaces
 **alerts the player of the presence of other mobs
 *Wooly Mammoth (snowy tundra)
 **stab attack
