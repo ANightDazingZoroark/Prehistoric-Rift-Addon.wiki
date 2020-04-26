@@ -2,5 +2,4 @@ This serves as an info dump for the molang queries of the mobs in the addon and 
 
 *General
 **<code>query.variant</code> is for defining mob variants
-*Tyrannosaurus
-**<code>query.is_sheared</code> defines the client animation of the mob roaring
+**<code>query.is_sheared</code> defines the client animation of mob abilities
