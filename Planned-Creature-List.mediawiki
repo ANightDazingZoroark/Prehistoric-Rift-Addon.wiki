@@ -216,6 +216,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Eats bamboo
 *Livyatan (cold ocean)
 **Swallows anything that's unlucky to pass by it
+*Mastodon
+**is smaller and more nimble than the mammoth
+**is capable of passively healing itself and other mobs around it (except mobs that its attacking) as long as there's food in its inventory
 *Megaloceros(snowy tundra, mountains, giant tree taiga)
 **Attacks anything it perceives as dangerous
 *Megatherium (snowy taiga, taiga, giant tree taiga)
@@ -254,6 +257,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **stab attack
 **frost breath that immobolizes anything in front of it
 **stone edge that can damage anything in a 3 x 8 area in front of it
+**can be equipped with a special sword or an axe to make killing mobs in an area easier
 *Wooly Rhino (snowy tundra, snowy taiga)
 **charge attack that instakills anything it hits
 *Zygomaturus
