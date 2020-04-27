@@ -183,6 +183,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **can run over air but cannot stand on it
 *Camelops (desert, badlands)
 **llama clone but for deserts oof
+**its saddle has a free cookery and pouches meant for water
 *Castoroides (swamp, river)
 **chops down trees and converts them into planks
 *Cave Bear (snowy tundra, snowy taiga, taiga, giant tree taiga)
