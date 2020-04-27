@@ -1,0 +1,43 @@
+mostly about crafting recipes
+=Tool Forge=
+Tool forge is divided into 3 tiers, which must be upgraded with the hammer
+==Tier 1==
+*Wooden Tools
+*Stone Tools
+*Leather Armor
+*Chainmail Armor
+*Bow
+*Saddle
+*Fishing Rod
+*Lead
+*Hammer
+*Command Staff
+==Tier 2==
+*Iron Tools
+*Gold Tools
+*Gold Armor
+*Iron Armor
+*Crossbow
+*Shears
+*Compass
+*Clock
+*Harvest Staff
+*Aggression Staff
+==Tier 3==
+*Diamond Tools
+*Netherite Tools
+*Diamond Armor
+*Netherite Armor
+
+=Mortar and Pestle=
+*blaze powder + coal/charcoal + gunpowder -> fire charge
+*saltpeter + coal/charcoal -> gunpowder
+*spider eye + brown mushroom + sugar -> fermented spider eye
+*blaze rod -> blaze powder
+*sugarcane -> sugar
+*whatever the dye is derived from -> dye
+*wheat -> wheat grains
+*potatoes -> crushed potatoes
+*carrots -> crushed potatoes
+*beetroot -> crushed beetroot
+*sweet berries -> crushed berries
