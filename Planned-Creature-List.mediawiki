@@ -191,6 +191,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can climb certain surfaces
 **Can collect honey from hives
 **Immune to bee stings
+**Can swim like it was a boat
 *Chalicotherium (snowy taiga, taiga, giant tree taiga)
 **Can turn blocks in front of it into a projectile it will throw at its targets
 *Desmostylus
