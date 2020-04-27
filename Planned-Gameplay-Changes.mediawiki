@@ -11,3 +11,4 @@ because why not
 *campfires can now be made by just throwing a log and a piece of animal fat on the ground
 *tools, armor, shields, flint and steel, saddles, fishing rods, shears, compasses, and clocks must now be crafted in the tool forge
 *fire charges, blaze powder, sugar, dyes, and stuff that can be crushed must now be made in mortar and pestle
+*most foodstuff must now be made in cookery
