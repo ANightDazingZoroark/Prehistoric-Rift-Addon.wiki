@@ -343,6 +343,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Eurypterus (lukewarm ocean, ocean)
 *Hallucigenia (deep lukewarm ocean, deep ocean)
 **Can be picked up and thrown as a projectile
+*Jellyfish
+**is conjured from nests in the prismarine chasms that are protected by guardians
 *Meganeura (swamp)
 **swarm the living shit out of anything if attacked
 *Nautilus (swamp, warm ocean, lukewarm ocean, ocean)
