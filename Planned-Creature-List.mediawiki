@@ -315,6 +315,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Terror Bird (plains, snowy tundra)
 **Runs very fast
 **Can enter an aggression mode that allows it to topple over whatever it will run into and attack it aggressively
+*Pelagornis
+**can fly, swim in water, float on water, and fly yeet
 
 =Amphibians=
 *Beelzebufo (swamp)
