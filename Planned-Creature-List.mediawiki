@@ -113,8 +113,6 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Dsungaripterus (jungle, mountain, desert, savanna, badlands)
 **flyable
 **snipe down enemies from the sky or the walls with a sharp quill
-*Elasmosaurus (warm ocean, lukewarm ocean, ocean)
-**strangle up stuff in water
 *Eryops (the nether)
 **Found in nether wastes and basalt deltas
 **If given treats, will dive down and deliver ancient debris to the player
