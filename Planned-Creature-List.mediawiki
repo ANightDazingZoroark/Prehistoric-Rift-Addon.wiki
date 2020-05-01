@@ -29,7 +29,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can teleport and climb up walls
 *Dromeasaurus (the nether)
 **found in nether wastes and basalt deltas
-**Is capable of climbing walls and even gliding
+**Is capable of climbing walls, hanging from ceilings, and even gliding
 *Dilophosaurus (plains, forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
 **frills and poison + blinding spit
 *Edmontosaurus
@@ -325,7 +325,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Hyloplesion (the end)
 **fly themselves to their targets to make an explosion
 *Koolasuchus (cold oceans)
+**can freeze itself (and its rider) as a form of defense
 *Prionosuchus (swamp, river, warm ocean, lukewarm ocean)
+**can stick itself to the bottom of the sea floor or climb up walls and ceilings
 
 =Invertebrates=
 *Anomalocaris (swamp, deep lukewarm ocean, deep ocean)
