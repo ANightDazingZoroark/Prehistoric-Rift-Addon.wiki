@@ -355,6 +355,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Opabinia (river, warm ocean)
 **use their trunk to grab stuff and gobble them up
 **is immune to negative effects like slowness and poison
+*Prodryas
 *Pulmonoscorpius (dark forest, swamp)
 **can do lots of damage and poison
 *Tick
