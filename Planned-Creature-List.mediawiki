@@ -55,6 +55,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Pachyrhinosaurus (snowy tundra, ice spikes, snowy taiga, snowy beach, mountain)
 *Parasaurolophus (plains, forest, dark forest, sparse forest, beach, taiga, giant tree taiga)
 **can use the horn to agrravate mobs around it and call other parasaurs
+**can collect truffles, iron nuggets, and gold nuggets from dirt and farm berries
 *Pelecanmimus
 **Has a pouch in it's lower jaw that can hold fish
 **Said pouch can be utilized by the player
