@@ -2,16 +2,15 @@ mostly about crafting recipes
 =Tool Forge=
 Tool forge is divided into 3 tiers, which must be upgraded with the hammer
 ==Tier 1==
-*Wooden Tools
-*Stone Tools
-*Leather Armor
-*Chainmail Armor
-*Bow
-*Saddle
-*Fishing Rod
-*Lead
-*Hammer
-*Command Staff
+*Wooden Tools (all of them need wooden planks/crimson planks/warped planks, sticks, and string/plant string)
+*Stone Tools (all of them need cobblestone/blackstone, sticks, and string/plant string)
+*Leather Armor (all of them need leather/chitin)
+*Chainmail Armor (all of them need iron nuggets and wool)
+*Bow (string/plant string, leather/chitin, sticks)
+*Saddle (string/plant string, leather/chitin, iron nuggets)
+*Fishing Rod (string/plant string, stick, iron nuggets)
+*Lead (string/plant string)
+*Harvest Staff (wooden hoe, a random tribute item)
 ==Tier 2==
 *Iron Tools
 *Gold Tools
@@ -21,7 +20,7 @@ Tool forge is divided into 3 tiers, which must be upgraded with the hammer
 *Shears
 *Compass
 *Clock
-*Harvest Staff
+*Command Staff
 *Aggression Staff
 ==Tier 3==
 *Diamond Tools
