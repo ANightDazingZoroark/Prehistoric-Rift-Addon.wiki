@@ -1,0 +1,7 @@
+As per the official [https://github.com/bridge-core/bridge./blob/master/plugin_docs/custom_components.md bridge. documentation], it is possible to make custom components. Though they technically aren't truly custom, they do a good job at easing the burden required to manage the highly complex behavior files of the mobs in the addon.
+
+==rift:wild_entity==
+This is used to manage how creatures act in the wild, and whether or not they can be tamed
+
+==rift:tamed_entity==
+This is used to manage how creatures act when tamed, including what they do when sitting and if they're rideable
