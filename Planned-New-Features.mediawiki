@@ -45,6 +45,8 @@ This page will be about the new features that will be added by the addon (beside
 ***storage module (has 5 double chest's worth of storage)
 ***passenger module (has 6 extra seats for more passengers)
 ***turret module (can shoot anything like a regular turret)
+*Cactus sap
+**can replenish hunger and thirst when consumed
 
 =Biomes=
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
