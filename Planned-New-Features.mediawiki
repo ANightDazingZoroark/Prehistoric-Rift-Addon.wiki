@@ -47,6 +47,8 @@ This page will be about the new features that will be added by the addon (beside
 ***turret module (can shoot anything like a regular turret)
 *Cactus sap
 **can replenish hunger and thirst when consumed
+*Tech Forge
+**is needed to make tech related stuff
 
 =Biomes=
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
