@@ -1,25 +1,25 @@
 This is the master list of mobs that will be added to the addon. Please note that this could be changed from time to time.
 =Dinosaurs=
-*Ankylosaurus (plains, sparse forest, mountains, giant tree taiga)
+*Ankylosaurus (savannah, desert, badlands)
 **lots o knockback
 **lots of health
 **somewhat ok damage
 **can smash stone with its club
-*Apatosaurus (forest, sparse forest, beach)
+*Apatosaurus (forests, plains)
 **destroys anything that is of a lower toughness than iron
 **carries chests, turrets, and players
-*Argentinosaurus
+*Argentinosaurus (redwoods)
 **good luck
 **carries chests, furnaces, crafting tables, brewing stands, farms, turrets, and many players
-*Brontosaurus
+*Brontosaurus (rivers, swamps)
 **Found in the swamps mostly submerged in water
-*Carnotaurus (plains, snowy tundra)
+*Carnotaurus (plains)
 **can rush at certain mobs to pick them up and gobble them up
 **for anything that it cannot instakill, it instead just rams into them
-*Compsugnathus
+*Compsugnathus (plains, forests)
 **when alone, will flee from practically large mobs
 **when in groups, will attack anything smaller than a player
-*Corythosaurus
+*Corythosaurus (everywhere as long as theres terrestrial plants)
 *Cristatusaurus (volcanoes)
 **Can swim in lava and fire lavaballs
 **Can smelt ores like a blast furnace
@@ -30,7 +30,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Dromeasaurus (the nether)
 **found in nether wastes and basalt deltas
 **Is capable of climbing walls, hanging from ceilings, and even gliding
-*Dilophosaurus (plains, forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
+*Dilophosaurus (forest, dark forest, sparse forest, beach, mountain, taiga, giant tree taiga)
 **frills and poison + blinding spit
 *Edmontosaurus
 *Gallimimus (plains)
@@ -215,6 +215,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Destroys anything below iron strength
 **Can throw rider into le sky
 **Eats bamboo
+*Inostrancevia (savannah)
 *Livyatan (cold ocean)
 **Swallows anything that's unlucky to pass by it
 *Mastodon
