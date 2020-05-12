@@ -121,7 +121,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can summon a harsh storm to screw with the player
 **May be either a windstorm to blow away the player or a lightning strike
 *Kaprosuchus (swamp)
-**grabs players and continuously damages them
+**found in the beaches and the oceans
+**can swim in water and run on land quite fast
+**can kill bugs easily
+**can harvest ores and stone
 *Kronosaurus
 **Feeds on prismarine to power its electrical charges
 *Liopluerodon (warm ocean, lukewarm ocean)
@@ -211,10 +214,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **very fast and somewhat tanky
 **can dig holes and destroy stone
 *Gigantopithecus(bamboo forest)
-**Bigfoot aaaa
-**Destroys anything below iron strength
-**Can throw rider into le sky
-**Eats bamboo
+**Eats bamboo and is very slow
+**if given a certain item, it will replicate it from time to time until it needs to eat again
 *Inostrancevia (savannah)
 *Livyatan (cold ocean)
 **Swallows anything that's unlucky to pass by it
