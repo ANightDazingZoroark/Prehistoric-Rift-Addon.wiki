@@ -183,6 +183,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **When riding on the players shoulder it can throw poop at anything the player attacks
 *Amphicyon (the end)
 **can run over air but cannot stand on it
+*Bush Dog
 *Camelops (desert, badlands)
 **llama clone but for deserts oof
 **its saddle has a free cookery and pouches meant for water
