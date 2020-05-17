@@ -368,6 +368,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Tusoteuthis (deep lukewarm ocean, deep ocean)
 **will try to grab anything it deems as food and eat them up in one scoop
 **if attacked, will puff out a blob of ink and swim away
+*Undopterix
 *Websteroprion
 **Underwater deathworm
 
