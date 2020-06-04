@@ -27,6 +27,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can turn water into ice and fire an ice beam to freeze anything it hits
 *Dakotaraptor (the end)
 **Can teleport and climb up walls
+*Deinochierus (swamps)
 *Dromeasaurus (the nether)
 **found in nether wastes and basalt deltas
 **Is capable of climbing walls, hanging from ceilings, and even gliding
@@ -41,6 +42,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Gorgosaurus (the nether)
 **Found in soulsand valleys
 **Emits an irritating static sound and casts blindness & nausea on its targets
+*Hysilophodon (jungles)
+*Laellynasaura
+**Found underground emitting light
 *Lythronax (volcano biomes)
 **Can manipulate metals such as iron and gold
 *Monolophosaurus (desert, savanna, badlands)
@@ -66,7 +70,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **really hates monsters and bugs to the point where it can instantly genocide them with ease
 *Scolosaurus
 **Found underground feeding on crystals
-**Can explode when threatened
+**Destroys obsidian
+**Can allow for ores to grow on its back
 *Spinosaurus (swamp, river, beach)
 **Hangs out in water most of the time
 **Has electroreception to detect anything it finds in the water
@@ -195,6 +200,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can collect honey from hives
 **Immune to bee stings
 **Can swim like it was a boat
+*Cave Leopard
+**Found underground
 *Chalicotherium (snowy taiga, taiga, giant tree taiga)
 **Can turn blocks in front of it into a projectile it will throw at its targets
 *Desmostylus
