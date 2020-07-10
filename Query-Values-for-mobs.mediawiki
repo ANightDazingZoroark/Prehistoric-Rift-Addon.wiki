@@ -2,4 +2,12 @@ This serves as an info dump for the molang queries of the mobs in the addon and 
 
 *General
 **<code>query.variant</code> is for defining mob variants
-**<code>query.is_sheared</code> defines the client animation of mob abilities
+*Tyrannosaurus
+**<code>query.is_sheared</code> is for defining if it is roaring
+*Stegosaurus
+**<code>query.is_powered</code> is for defining if its harvesting
+*Triceratops
+**<code>query.is_sheared</code> is for defining if it being patted by the player in the wild
+**<code>query.is_powered</code> is for defining if it is in its rage mode
+*Utahraptor
+**<code>query.is_sheared</code> is for defining if it is using its pack buff ability
