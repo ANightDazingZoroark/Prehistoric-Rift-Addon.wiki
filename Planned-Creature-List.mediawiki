@@ -170,6 +170,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **scares away piranhas, pufferfish, drowned, and plesiosauruses
 *Scutosaurus
 **Can carry potions, water, and lava within their shells
+*Stupendemys
+**giant raft
 *Titanoboa (swamp)
 **Emerges from the waters to say fuck you and choke you to death
 *Titanophoneus (the nether)
