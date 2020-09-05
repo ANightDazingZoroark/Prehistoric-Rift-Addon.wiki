@@ -128,7 +128,7 @@ Yep
 
 =Furniture=
 Crafted in the crafting table
-==Craftable==
+
 *Wooden Chair
 *Wooden Table
 *Dinosaur Gate
