@@ -125,13 +125,9 @@ Yep
 **Keeps the fencing together
 *Tool Infuser
 **Allows you to craft tools with tribute items from certain mobs
-*Dye Extractor
-**Extracts dye from anything that has colored variants
-*Dyer
-**is now required to extract dyes from stuff and dye stuff
 
 =Furniture=
-Crafted in the furniture smith. Requires blueprints, which can either be crafted or obtained in chests in the wild
+Crafted in the crafting table
 ==Craftable==
 *Wooden Chair
 *Wooden Table
@@ -142,7 +138,6 @@ Crafted in the furniture smith. Requires blueprints, which can either be crafted
 *Wooden Cage
 *Wooden Sofa
 *Wooden Mailbox
-==Traded from villagers==
 *Plastic Chair
 *Plastic Table
 *Plastic Cabinet
@@ -151,7 +146,6 @@ Crafted in the furniture smith. Requires blueprints, which can either be crafted
 *Refrigerator
 *Iron Cage
 *Comfy Sofa
-==Found in chests==
 *Vault
 *Computer
 *Console
