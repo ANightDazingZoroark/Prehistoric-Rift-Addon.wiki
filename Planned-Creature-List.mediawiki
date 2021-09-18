@@ -83,6 +83,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can harvest crops more efficiently than a player can
 *Giganotosaurus
 **Tier 3 tame
+**Apex Predator
 **Spawn in large taigas
 **Have the Tyrannosaurus' hunting system
 **The less health they have, the more damage they can deal and resist, and at a low enough health they will be able to break stone
@@ -132,6 +133,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **They can harvest obsidian efficiently
 *Spinosaurus
 **Tier 3 tame
+**Apex predator
 **Spawns in swamps, jungles, and maybe even rivers
 **Gain regeneration and strength when in water
 **Will use bite attack in water and slash attack in land
@@ -147,12 +149,6 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Spawns in forests and jungles
 **Are extremely aggressive despite being herbivores
 **Can harvest crops, meat, and many more resources (except for anything that has something to do with stone) more efficiently than a player can
-*Troodon
-**Tier 3 tame
-**Spawn in forests, dark forests, taigas, and jungles, though they will come out every night to attack villages
-**They feast exclusively on humans
-**They may be even seen using human equipment or riding other creatures
-**idk what to do with them if they're tamed
 *Unenlegia
 **Tier 2 tame
 **Spawn in the deep dark, or anywhere underground if a valid target lingers in the dark for too long
@@ -168,16 +164,49 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Tier 3 tame
 **Spawn in jungles
 **Are large feathered dragon like creatures than can spew poison
-*Yutyrannus
+
+=Reptiles=
+*Azhdarcho
 **Tier 3 tame
-**Spawn in tundras, taigas, and mountains
-**Will usually be followed by direwolves and smilodons
-**They can give a roar that grants resistance and strength to their allies
-*Zalmoxes
+**Despite being pterasaurs, they are flightless and their wings have become so small
+**They use their long pointy beaks to graze from trees or pierce through mob's skins
+**When tamed, they can be used for a higher chance to get rare drops from mobs
+*Bolyeria
+**Tier 3 tame
+**Apex predator
+**Will burrow underneath sand and dirt, then come out and drag you into the ground in the hopes that you suffocate or die to their poisonous bites
+*Cearadactylus
+**Tier 3 tame
+**Apex predator
+**Will spawn in the end and shoot dragon breath at any unfortunate souls
+*Dimorphodon
+**Tier 2 tame
+**Can ride on the player's shoulder
+**When its riding on your shoulder you can use the command staff to make it so that it can summon an entire flock of Dimorphodons to stun and damage targets over time
+*Dsungaripterus
+**Tier 2 tame
+**Can shoot drills that can pierce through blocks
+*Eryops
+**Untameable
+**If you give them netherwart treats they will go down into the lava and come out with an item encased in a lavaproof sac
+**This item can be anything, including gold or netherite scraps
+*Icthyosaurus
+**Tier 2 tame
+**Same as Utahraptor but for use underwater
+*Plesiosaurus
 **Tier 1 tame
-**Spawn in tundras
-**Can be found destroying berry bushes, but they may invade your farms to steal your crops
-**You can however tame them and make them harvest crops for you
-
-
-
+**Their skin is entirely made up of kelp and other sea grass
+**Will be attacked by both herbivores and carnivores
+**When threatened it will create a whirlpool that can stun all affected mobs for a short time before swimming away
+*Pteranadon
+**Tier 1 tame
+**Very frail
+**Can only last for about 3 minutes in the air when ridden
+**Can harvest fish when close to a body of water and when the player uses harvest staff
+*Quetzalcoatlus
+**Tier 3 tame
+**Can only last for about 12 minutes in the air when ridden
+**You can place a platform on their backs and place stationary weapons and other passengers on said platforms
+*Titanoboa
+**Untameable
+**Will randomly pop out of the water to poison anything they find
