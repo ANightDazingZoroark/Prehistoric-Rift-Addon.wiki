@@ -4,209 +4,144 @@ This is the master list of mobs that will be added to the addon. Please note tha
 
 =Dinosaurs=
 *Allosaurus
-**Tier 3 tame
-**Spawns in mountains
-**Comes in many different variants all of which can apply a random negative effect on their targets
-*Ankylosaurus
-**Tier 2 tame
-**Spawns in deserts and mesas
-**Can expand their back spikes to passively damage anything that approaches it when threatened
-**Can mine all kinds of ores more efficiently than a player can
 *Argentinosaurus
-**Tier 3 tame
-**Spawn in large taigas
-**Are so big and massive that when they're around a boss bar appears and special music will play
-**Are extremely powerful
-**Will always drop their eggs
-**When tamed, they're practically invincible and almost everything will ignore you, and you can even place many stationary weapons on top of it
+*Ankylosaurus
 *Baryonyx
-**Tier 2 tame
-**Will usually attack fish only
-**They have a pouch in their lower jaw that lets them store large amounts of fish for later
 *Brontosaurus
-**Tier 1 tame
-**Spawn in swamps
-**Require water to move around, otherwise they get dragged down into the ground and will eventually die
-**Are covered in armor and have weird rocket like parts that let them boost through water (perfect for ocean navigation)
 *Carnotaurus
-**Tier 2 tame
-**Spawns in plains
-**Can pick up animals to eat them, or monsters to throw them at players
-**Are quite fast
+*Coelophysis
 *Compsugnathus
-**Untameable
-**Can be thrown to confuse mobs
-**You can implant brain chips in them to make them less hostile towards you and make them commit suicide after some time
 *Corythosaurus
-**Tier 1 tame
-**Spawn in mushroom islands
-**Can be given stimulants in order to make alcoholic drinks
-**You can get drunk from them, or give them to creatures to automatically tame them (though they will commit suicide after 10 minutes)
 *Cristatusaurus
-**Tier 3 tame
-**Spawn in volcanoes
-**Can swim in lava and can explode
-**Can be also used as living furnaces
-**Will take damage in cold environments
 *Cryolophosaurus
-**Tier 2 tame
-**Spawn in tundras
-**Will spew ice to freeze their targets or solidify water
-**Will take damage in hot environments
 *Dakotaraptor
-**Tier 2 tame
-**Spawn in the end
-**Can climb walls and teleport around
 *Deinochierus
-**Tier 3 tame
-**Spawns in lush caves
-**Can summon monsters as support
-**Can harvest crops and meat more efficiently than a player can
 *Dilophosaurus
-**Tier 2 tame
-**Spawns in forests and jungles
-**Can spit a blinding poison blob at their targets
-**Can also spew out a poison trap that, when triggered, will explode, granting poison and blindness to anything in its vicinity and dealing massive damage
 *Dromeasaurus
-**Tier 3 tame
-**Can only be found by finding Dromeasaurus eggs in bastions or nether fortresses
-**When hatched, they can be grown up and used as elytras for use in the nether that can also climb up walls & ceilings and swim in lava
-**They cannot survive in the overworld
 *Edmontosaurus
-**Tier 1 tame
-**Spawn in plains
-**If given stimulants they will immediately excrete lots of bonemeal
 *Gallimimus
-**Tier 1 tame
-**Spawn in plains
-**Are extremely fast and can carry 2 passengers
-**Can harvest crops more efficiently than a player can
 *Giganotosaurus
-**Tier 3 tame
-**Apex Predator
-**Spawn in large taigas
-**Have the Tyrannosaurus' hunting system
-**The less health they have, the more damage they can deal and resist, and at a low enough health they will be able to break stone
 *Hysilophodon
-**Tier 1 tame
-**Spawn in forests and dark forests
-**If attacked they'll spit an acidic substance then run away
-**If tamed they can ride on your shoulder
 *Leallynsaura
-**Tier 1 tame
-**Spawn in lush caves
-**Are extremely skittish, when attacked they'll emit a bright light that scares most underground mobs away
-**If tamed they can ride on your shoulder
 *Lythronax
-**Tier 3 tame
-**Spawn in volcanoes
-**Are basically tyrannosauruses if they were fully covered with feathers and were half machine (their entire head and spike are robotic)
-**Can charge up a devastating laser attack
+*Megaraptor
+*Metriacanthosaurus
 *Monolophosaurus
-**Tier 2 tame
-**Spawn in deserts and mesas
-**Are entirely covered with spikes and even have spiked frills
-**They will rapidly fire needles at their targets
+*Oviraptor
 *Pachycephalosaurus
-**Tier 2 tame
-**Spawn in jungles
-**Their headbutt attacks can easily slow down their targets and they can also break blocks weaker than wood
 *Pachyrhinosaurus
-**Tier 1 tame
-**Spawn in snowy taigas and tundras
-**Are fully covered in feathers
-**Will become invisible when its snowing 
+*Pegomastax
 *Rugops
-**Tier 2 tame
-**Spawn in the end
-**They can teleport surrounding creatures to its area where it can then go on to kill them
-*Saurophaganax
-**Tier 2 tame
-**Spawns nearly anywhere at night
-**Are nocturnal
-**They like to eat monsters and bugs instead of regular animals
-**Upon killing enough monsters they may emit a bright glow that kills all nearby monsters and bugs
 *Scolosaurus
-**Tier 1 tame
-**Spawn underground
-**You can place ores on them to make them grow on their back over time
-**They can harvest obsidian efficiently
 *Spinosaurus
-**Tier 3 tame
-**Apex predator
-**Spawns in swamps, jungles, and maybe even rivers
-**Gain regeneration and strength when in water
-**Will use bite attack in water and slash attack in land
-**Have electroreception and can use this to detect water dwellers
+*Tarbosaurus
 *Tenontosaurus
-**Tier 2 tame
-**Spawns in dark forests
-**When attacked, will emit hypnotizing pheromones to turn the attackers into protectors (humans and monsters are immune to this)
-**The hypnotized protectors will protect the Tenontosaurus for some time before committing suicide
-**They can also throw hypnosis traps that, when triggered, can automatically tame creatures it hits (creatures tamed through this method commit suicide after 5 minutes)
 *Therizinosaurus
-**Tier 3 tame
-**Spawns in forests and jungles
-**Are extremely aggressive despite being herbivores
-**Can harvest crops, meat, and many more resources (except for anything that has something to do with stone) more efficiently than a player can
 *Unenlegia
-**Tier 2 tame
-**Spawn in the deep dark, or anywhere underground if a valid target lingers in the dark for too long
-**Leallynsaurua can scare them off and make them go dig to some random place far away
-**They can be tamed and they can climb up walls
-**????
 *Velociraptor
-**Tier 2 tame
-**Spawn in deserts
-**Will swarm larger creatures
-**Tamed Velociraptors can be used for reconnaissance (u can control them without actually moving your original body around) and make them summon more velociraptors in areas you want to deal with
 *Yi qui
-**Tier 3 tame
-**Spawn in jungles
-**Are large feathered dragon like creatures than can spew poison
 
 =Reptiles=
 *Azhdarcho
-**Tier 3 tame
-**Despite being pterasaurs, they are flightless and their wings have become so small
-**They use their long pointy beaks to graze from trees or pierce through mob's skins
-**When tamed, they can be used for a higher chance to get rare drops from mobs
 *Bolyeria
-**Tier 3 tame
-**Apex predator
-**Will burrow underneath sand and dirt, then come out and drag you into the ground in the hopes that you suffocate or die to their poisonous bites
 *Cearadactylus
-**Tier 3 tame
-**Apex predator
-**Will spawn in the end and shoot dragon breath at any unfortunate souls
+*Cryodrakon
 *Dimorphodon
-**Tier 2 tame
-**Can ride on the player's shoulder
-**When its riding on your shoulder you can use the command staff to make it so that it can summon an entire flock of Dimorphodons to stun and damage targets over time
 *Dsungaripterus
-**Tier 2 tame
-**Can shoot drills that can pierce through blocks
 *Eryops
-**Untameable
-**If you give them netherwart treats they will go down into the lava and come out with an item encased in a lavaproof sac
-**This item can be anything, including gold or netherite scraps
+*Hatzegopteryx
 *Icthyosaurus
-**Tier 2 tame
-**Same as Utahraptor but for use underwater
+*Kaprosuchus
+*Kronosaurus
+*Liopluerodon
+*Longisquama
+*Megalania
+*Mosasaurus
+*Paleophis
 *Plesiosaurus
-**Tier 1 tame
-**Their skin is entirely made up of kelp and other sea grass
-**Will be attacked by both herbivores and carnivores
-**When threatened it will create a whirlpool that can stun all affected mobs for a short time before swimming away
+*Prognathodon
 *Pteranadon
-**Tier 1 tame
-**Very frail
-**Can only last for about 3 minutes in the air when ridden
-**Can harvest fish when close to a body of water and when the player uses harvest staff
 *Quetzalcoatlus
-**Tier 3 tame
-**Can only last for about 12 minutes in the air when ridden
-**You can place a platform on their backs and place stationary weapons and other passengers on said platforms
+*Rhamphorhynchus
+*Scutosaurus
+*Sinomacrops
+*Stupendemys
 *Titanoboa
-**Untameable
-**Will randomly pop out of the water to poison anything they find
+*Titanophoneus
+
+=Mammals=
+*Aegyptopithecus
+*Bush Dog
+*Camelops
+*Castoroides
+*Cave Bear
+*Cave Leopard
+*Chalicotherium
+*Desmostylus
+*Doediecurus
+*Entelodon
+*Giganotopithecus
+*Hyenadon
+*Inostrancevia
+*Livyatan
+*Mastodon
+*Megatherium
+*Moschops
+*Onychonycteris
+*Palaeocastor
+*Paracerethium
+*Phiomia
+*Pristerognathus 
+*Protocoptodon
+*Purlovia
+*Smilodon
+*Thylacine
+*Woolly Mammoth
+*Woolly Rhino
+
+=Fish=
+*Anglerfish
+*Dunkelosteous
+*Leedsicthys
+*Megalodon
+*Onchopristis 
+*Xiphactinus
+
+=Birds=
+*Alexornis
+*Argentavis
+*Cathayornis
+*Enantiophoenix
+*Haast's Eagle
+*Kairuku
+*Laughing Owl
+*Moa
+*Pelagornis
+*Terror Bird
+
+=Amphibians=
+*Beelzebufo
+*Diplocaulus
+*Hyloplesion 
+*Koolasuchus
+*Prionosuchus 
+
+=Invertebrates=
+*Aphthoroblattina
+*Arthropluera
+*Darekia
+*Eurypterus
+*Hallucigenia
+*Jellyfish
+*Meganeura
+*Megaarachnid
+*Nautilus
+*Opabinia
+*Prodryas
+*Pulmonoscorpius
+*Tick
+*Titanomyrma
+*Trilobite
+*Tusoteuthis
+*Undopterix
+*Websteroprion
