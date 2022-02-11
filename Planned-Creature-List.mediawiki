@@ -5,90 +5,340 @@ This is the master list of mobs that will be added to the addon. Please note tha
 =Dinosaurs=
 *Allosaurus
 *Argentinosaurus
+**Tier 3 tame
+**Found in redwood biomes (see planned new features page), but their spawn rules are similar to that of the generation rules of a village
+**Apatosaurus but way more op at the cost of being so slow
 *Ankylosaurus
-*Baryonyx
+**Tier 2 tame
+**Found in deserts and badlands
+**Can harvest or mine stone related blocks and ores for you
+**May expand its spikes when it is hurt
+**Take half damage from melee attacks and are immune to projectiles
 *Brontosaurus
+**Tier 2 tame
+**Found in oceans
+**An aquatic sauropod 
 *Carnotaurus
+**Tier 2 tame
+**Found in plains
+**Can run fast, carry small mobs, and even throw them
+**In the wild they may pick up and throw hostile mobs at the player
 *Coelophysis
+**Tier 1 tame
+**Generic wolf clone but is immune to poison
 *Compsugnathus
+**Untameable
+**Extremely aggressive, but can be picked up and thrown later
+**Can be lobotomized to ensure that they do not attack players or tamed creatures but at the cost of them dying after 1 minute
 *Corythosaurus
+**Tier 1 tame
+**Can convert crops into alcoholic beverages
 *Cristatusaurus
+**Tier 3 tame
+**Found in volcano biomes (see planned new features page)
+**Can swim in lava, are fireproof, can explode, can be used as a furnace that instantly smelts things
 *Cryolophosaurus
+**Tier 2 tame
+**Found in the ice spikes biomes
+**Can shoot ice beams that slow down and eventually freeze their targets
 *Dakotaraptor
+**Tier 2 tame
+**Found in the end
+**Can teleport around and climb
 *Deinochierus
+**Tier 3 tame
+**Found in lush caves
+**Are aggressive towards players and will summon shadowy versions of the vanilla monsters to attack them
 *Dilophosaurus
+**Tier 2 tame
+**Basically the JP dilos but they can be ridden
+**They can also be used to plant traps that, when triggered, will cause a small explosion that deals some damage and can badly poison affected mobs
 *Dromeasaurus
+**Tier 3 tame
+**Apex predator
+**Found in the nether
+**Besides from killing wild Dromeasauruses, their eggs can be found in bastion chests and dromeasaurus nests
+**Can glide
 *Edmontosaurus
+**Tier 1 tame
+**Like to eat mushrooms and can harvest lots of them
 *Gallimimus
+**Tier 1 tame
+**Have an adrenaline rush ability that lets them run so fast
 *Giganotosaurus
+**Tier 3 tame
+**Apex predator
+**Found in the redwoods biomes (see planned new features page) and large taiga biomes
+**Besides from killing wild Giganotos, their eggs can be found in giganotosaurus nests
 *Hysilophodon
+**Tier 1 tame
+**Can be found by breaking leaf blocks, when they come out they will vomit at you, dealing 1 damage and making you blind
+**When tamed you can let them ride on your shoulder and have them blind things for you
 *Leallynsaura
+**Tier 1 tame
+**Found in lush caves
+**They possess something on their tail that emits dynamic light
+**You can make them ride your shoulder
 *Lythronax
-*Megaraptor
-*Metriacanthosaurus
+**Tier 3 tame
+**Found in volcano biomes (see planned new features page)
+**Their heads are basically made out of metal, redstone, and glowstone, but the rest of their body is completely organic
+**Can shoot powerful lasers that take time to charge up
 *Monolophosaurus
+**Tier 2 tame
+**Found in deserts and badlands
+**Have frills full of spikes that can be retracted like that of the Dilophosauruses', and their tail and back are also full of spikes
+**They can fire the spikes from their frills towards their targets
 *Oviraptor
+**Tier 1 tame
+**Found in forests and jungles
+**Will destroy eggs and eat them
+**If tamed they can be given a certain stimulant that lets it make tamed creatures around it lay eggs every once in a while, this state lasts for 5 minutes
 *Pachycephalosaurus
+**Tier 1 tame
+**Found in jungles
+**Are very fast and can break blocks
 *Pachyrhinosaurus
+**Tier 1 tame
+**Found in taigas
+**Are covered with thick fur
+**idk what to do with them tbh
 *Pegomastax
+**Tier 1 tame
+**Can be found in plains
+**May steal crops from your farms, if you attempt to interrupt them they will fight back by using their quills
+**Can be tamed and repurposed for automatic harvesting
 *Rugops
+**Tier 2 tame
+**Found in the end
+**Will teleport targets to its location before proceeding to kill them
 *Scolosaurus
+**Tier 2 tame
+**Found underground
+**You can place ores on them so that they will grow all over their back for harvesting later on
+**Can harvest obsidian
 *Spinosaurus
-*Tarbosaurus
+**Tier 3 tame
+**Apex predator
+**Found in swamps
+**Besides from killing wild spinos, their eggs can be found in spinosaurus nests
+**Can be used as both aquatic and amphibious mounts
+**If in water they can regenerate health and become stronger
+**They can use electroreception to detect mobs within water
 *Tenontosaurus
+**Tier 2 tame
+**Found in dark forest biomes
+**Like to eat mushrooms
+**May be followed by a group of hypnotized zombies, skeletons, Utahraptors, or Dilophosauruses
+**The feathers on their tail emit pheromones that can hypnotize most mobs as long, as well as to slap their targets just in case, or to make them fight each other to distract them
+**They can also leave a trap that can either hypnotize those that trigger it or make them infight
 *Therizinosaurus
+**Tier 3 tame
+**Found in jungles
+**Their large claws deal lots of damage
+**They can harvest crops, pumpkins, melons, leaves, planks, and meat using either their claws or snout
 *Unenlegia
+**Tier 3 tame
+**Apex predator
+**If you stay in a dark area while below y = 0 for too long they will come out of the ground and proceed to kill you
+**If in the presence of light they will either burrow away never to be seen again when wild or will hide when tamed
+**Besides doing things a Utahraptor can normally do they can also fire energy balls that do splash damage
 *Velociraptor
+**Tier 2 tame
+**Found in deserts
+**Wolf clones except that the amount of damage they deal depends on how many tamed velociraptors are nearby
 *Yi qui
+**Tier 3 tame
+**Found in yi qui nests in the jungles
+**Are basically dragons that spit out a noxious poison that can apply deadly poison and corrode most blocks
 
 =Reptiles=
 *Azhdarcho
+**Tier 2 tame
+**Found in savannahs
+**Despite being pterasaurs they are completely flightless
+**Mobs killed by them are more likely to drop their rare drops (ex, killing a Tyranno with it makes them more likely to drop their eggs or arms)
 *Bolyeria
+**Tier 3 tame
+**Apex predator
+**Found in deserts
+**Can burrow into sand, dirt, or gravel
+**Can spit poison at their targets and have a poisonous bite
 *Cearadactylus
+**Tier 2 tame
+**Found in the end
+**Flyable mounts that can also spit dragon's breath
+**You can also interact with them to get dragon's breath
 *Cryodrakon
+**Tier 2 tame
+**Found in snowy peaks
+**Flyable mounts that can shoot ice beams that can freeze you
 *Dimorphodon
+**Tier 1 tame
+**Found in jungles
+**Can ride on the player's shoulder
+**Basically flying wolf clones
 *Dsungaripterus
+**Tier 2 tame
+**Found in extreme hills
+**Have a slingshot-like mechanism on their head that can shoot a variety of projectiles at their targets
+**Normally they shoot their own generic projectiles, but you can give them potion arrows to do some shake ups
 *Eryops
+**Untameable
+**Found in the lava lakes in the nether
+**You can give them treats to make them dive down and give you free netherite
 *Hatzegopteryx
+**Tier 3 tame
+**Found above oceans
+**Will summon whirlwinds that can make you levitate or thunderstorms
 *Icthyosaurus
+**Tier 2 tame
+**Found in oceans
+**Basically aquatic utahraptors
 *Kaprosuchus
+**Tier 2 tame
+**Found in the aquifers underground
+**Are basically sarcosuchuses except that they have normal speed on land and can jump
 *Kronosaurus
+**Tier 2 tame
+**Found in prismarine oceans (see planned new features page)
+**Feed off jellyfish to power up their electric attacks
+**These electric attacks can stun their targets and continuously damage them
 *Liopluerodon
+**Tier 2 tame
+**Extremely rare in the oceans
+**Can be given enchanted books to exchange them for a much better version of them
+**Can be given a heart of the sea to act as a mobile conduit
 *Longisquama
+**Untameable
+**Found in jungles
+**idk what to do with them maybe they'll just drop feathers
 *Megalania
+**Tier 2 tame
+**Found in badlands
+**Their poison can make armor rapidly lose durability and disable damage reduction on certain creatures
 *Mosasaurus
+**Tier 3 tame
+**Found in the oceans
+**Apex predator
+**Can be given a special saddle that turns it into a living submarine
+**When it has the special saddle equipped all mobs riding it get water breathing, the special saddle also can be equipped with a torpedo launcher
 *Paleophis
+**Tier 1 tame
+**Found in the oceans
+**Can ride the player's shoulder
+**If its riding on the player the player can apply poison on anything they hit
 *Plesiosaurus
+**Tier 1 tame
+**Found in the oceans
+**Are entirely made up of kelp and meat, which makes them a common target for both herbivores and carnivores
+**If attacked they will make a whirlpool that stuns most mobs
 *Prognathodon
+**Tier 2 tame
+**Found in the end
+**Will fly around and can be equipped with mounted guns, also have a stamina boost ability
 *Pteranadon
+**Tier 1 tame
+**Found in beaches
+**Well whaddya know
+**Are fast but get tired easily after flying short distances
 *Quetzalcoatlus
+**Tier 3 tame
+**Found way high up in the sky
+**When tamed they can be equipped with mounted weapons or tnt launchers
 *Rhamphorhynchus
+**Tier 2 tame
+**Found in the nether
+**Can spit fireballs at their targets
+**Can ride on the player's shoulder
 *Scutosaurus
+**Tier 1 tame
+**Found in deserts and badlands
+**They have hollow shells which you can store up to 9 bucket's worth of lava or water or 27 bottles worth of potions
 *Sinomacrops
+**Untameable
+**Found underground
+**Will eat all sources of light nearby
 *Stupendemys
+**Tier 2 tame
+**A large turtle that you can practically use as a raft
+**You can transport multiple creatures over it and place mounted weapons on it
 *Titanoboa
+**Untameable
+**Found in rivers, may come out just to poison you
 *Titanophoneus
+**Tier 2 tame
+**Found in warped or crimson forests
+**Are completely covered in warped or crimson fungi to the point of blindness
+**The fungi can be sheared off
 
 =Mammals=
 *Aegyptopithecus
+**Tier 1 tame
+**Found from breaking leaves
+**Can ride the player's shoulder
+**They can throw poop at their targets, which deal quite some damage
 *Bush Dog
+**Tier 1 tame
+**Can be found in villages or in jungles
+**Are basically wolf clones but are good at swimming
 *Camelops
+**Tier 1 tame
+**Found in deserts or badlands
 *Castoroides
-*Cave Bear
+**Tier 1 tame
+**Found in rivers and swamps or in beaver dams
+**Can be used as amphibious mounts and are great at harvesting wood
 *Cave Leopard
+**Tier 2 tame
+**Found underground
+**Can pounce, climb walls and ceilings, and crouch to make hitbox size smaller
 *Chalicotherium
+**Tier 2 tame
+**Found in redwood biomes (see planned new features page)
 *Desmostylus
-*Doediecurus
-*Entelodon
+**Tier 1 tame
+**Found in oceans
+**Will automatically sink but can boost themselves up
+*Direbear
+**Tier 2 tame
+**Can be found in flower forests, large taigas, and redwoods (see planned new features page)
+**Can swim, climb most blocks, and harvest honey from beehives
+**Can convert honeycombs into honey
 *Giganotopithecus
+**Tier 1 tame
+**Found in jungles
+**Like to eat bamboo and bugs
+**Can climb up most blocks
 *Hyenadon
+**Tier 1 tame
+**Found in savannahs
+**Basic wolf clone except that when they kill a mob they gain the strength effect, which becomes stronger for every additional mob killed (up to level 5 only)
 *Inostrancevia
+**Tier 2 tame
+**Found in savannahs
+**Basically the Utahraptors for savannah biomes 
+**Can shear sheep and harvest leather from killing mobs
 *Livyatan
+**Untameable
+**Found in cold oceans
+**Big ass carnivorous whale that drops lots of meat and ambergris
 *Mastodon
+**Tier 2 tame
+**Found in savannahs
+**Can rapidly regenerate health 
+**When tamed, it can pass its regeneration ability on to other tamed mobs 
 *Megatherium
+**Tier 2 tame
+**Found in large taigas
 *Moschops
-*Onychonycteris
+**Tier 1 tame
+**Found in dark forests
+**Can convert dirt, stone, sand, gravel, and other useless blocks you may get from mining into xp
 *Palaeocastor
+**Untameable
+**Can be found while mining ores
+**Will attack you on sight because yes
 *Paracerethium
 *Phiomia
 *Pristerognathus 
