@@ -1,7 +1,0 @@
-because why not
-
-==Vanilla Mobs==
-*Vanilla animals will run away from predators
-*Skeletons and Strays may have aggravating horns to knock back their targets and make other creatures attack you
-*Illagers and Piglins will utilize tamed mobs and ride them, and may even have guns
-*Villages are now defended by the mobs of the addon and guards
