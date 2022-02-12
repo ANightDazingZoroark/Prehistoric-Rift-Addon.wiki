@@ -4,6 +4,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 
 =Dinosaurs=
 *Allosaurus
+**Tier 3 tame
+**Apex predator
 *Argentinosaurus
 **Tier 3 tame
 **Found in redwood biomes (see planned new features page), but their spawn rules are similar to that of the generation rules of a village
@@ -25,9 +27,11 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **In the wild they may pick up and throw hostile mobs at the player
 *Coelophysis
 **Tier 1 tame
+**Found in plains
 **Generic wolf clone but is immune to poison
 *Compsugnathus
 **Untameable
+**Found in forests and lush caves
 **Extremely aggressive, but can be picked up and thrown later
 **Can be lobotomized to ensure that they do not attack players or tamed creatures but at the cost of them dying after 1 minute
 *Corythosaurus
@@ -47,7 +51,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can teleport around and climb
 *Deinochierus
 **Tier 3 tame
-**Found in lush caves
+**Found in deep dark (when its added)
 **Are aggressive towards players and will summon shadowy versions of the vanilla monsters to attack them
 *Dilophosaurus
 **Tier 2 tame
@@ -96,7 +100,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **If tamed they can be given a certain stimulant that lets it make tamed creatures around it lay eggs every once in a while, this state lasts for 5 minutes
 *Pachycephalosaurus
 **Tier 1 tame
-**Found in jungles
+**Found in jungles and lush caves
 **Are very fast and can break blocks
 *Pachyrhinosaurus
 **Tier 1 tame
@@ -114,7 +118,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Will teleport targets to its location before proceeding to kill them
 *Scolosaurus
 **Tier 2 tame
-**Found underground
+**Found in dripstone caves
 **You can place ores on them so that they will grow all over their back for harvesting later on
 **Can harvest obsidian
 *Spinosaurus
@@ -149,8 +153,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Wolf clones except that the amount of damage they deal depends on how many tamed velociraptors are nearby
 *Yi qui
 **Tier 3 tame
-**Found in yi qui nests in the jungles
+**Found in jungles
+**Besides from killing wild yi quis, their eggs can be found in yi qui nests
 **Are basically dragons that spit out a noxious poison that can apply deadly poison and corrode most blocks
+**Will become tired and forcibly come down to the ground after 12 minutes being flown when ridden
 
 =Reptiles=
 *Azhdarcho
@@ -170,9 +176,11 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Flyable mounts that can also spit dragon's breath
 **You can also interact with them to get dragon's breath
 *Cryodrakon
-**Tier 2 tame
-**Found in snowy peaks
+**Tier 3 tame
+**Found in the snowy peaks
+**Besides from killing wild cryodrakons, their eggs can be found in cryodrakon nests
 **Flyable mounts that can shoot ice beams that can freeze you
+**Will become tired and forcibly come down to the ground after 8 minutes being flown when ridden
 *Dimorphodon
 **Tier 1 tame
 **Found in jungles
@@ -183,6 +191,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Found in extreme hills
 **Have a slingshot-like mechanism on their head that can shoot a variety of projectiles at their targets
 **Normally they shoot their own generic projectiles, but you can give them potion arrows to do some shake ups
+**Will become tired and forcibly come down to the ground after 8 minutes being flown when ridden
 *Eryops
 **Untameable
 **Found in the lava lakes in the nether
@@ -241,11 +250,12 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Tier 1 tame
 **Found in beaches
 **Well whaddya know
-**Are fast but get tired easily after flying short distances
+**Very fast but will become tired and forcibly come down to the ground after 3 minutes being flown when ridden
 *Quetzalcoatlus
 **Tier 3 tame
 **Found way high up in the sky
 **When tamed they can be equipped with mounted weapons or tnt launchers
+**Somewhat slow and will become tired and forcibly come down to the ground after 8 minutes being flown when ridden
 *Rhamphorhynchus
 **Tier 2 tame
 **Found in the nether
@@ -257,8 +267,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **They have hollow shells which you can store up to 9 bucket's worth of lava or water or 27 bottles worth of potions
 *Sinomacrops
 **Untameable
-**Found underground
-**Will eat all sources of light nearby
+**Found underground (except lush caves)
+**Will eat all sources of light nearby, and become extremely aggressive when near light
 *Stupendemys
 **Tier 2 tame
 **A large turtle that you can practically use as a raft
@@ -291,7 +301,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can be used as amphibious mounts and are great at harvesting wood
 *Cave Leopard
 **Tier 2 tame
-**Found underground
+**Found underground (except lush caves)
 **Can pounce, climb walls and ceilings, and crouch to make hitbox size smaller
 *Chalicotherium
 **Tier 2 tame
@@ -305,6 +315,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can be found in flower forests, large taigas, and redwoods (see planned new features page)
 **Can swim, climb most blocks, and harvest honey from beehives
 **Can convert honeycombs into honey
+*Entelodon
+**Tier 2 tame
+**Are omnivorous
+**Can be used to harvest dirt, sand, gravel, and clay
 *Giganotopithecus
 **Tier 1 tame
 **Found in jungles
@@ -341,57 +355,177 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Will attack you on sight because yes
 *Paracerethium
 *Phiomia
-*Pristerognathus 
+*Pristerognathus
 *Protocoptodon
+**Tier 1 tame
+**Found in badlands
+**Can harvest potatoes, carrots, and beetroot from dirt
 *Purlovia
+**Tier 1 tame
+**Found underground or in purlovia burrows
+**Eats iron, gold, and copper
+**Are blind, but can burrow
+**When tamed they can be used to dig, climb, and harvest ores
 *Smilodon
+**Tier 3 tame
+**Apex predator
+**Found in all areas with snow
+**Will stay hidden in the snow until their target is near, from which they will pounce at them
+**Can shear sheep and harvest leather from killing mobs
 *Thylacine
+**Tier 1 tame
+**Found in savannahs
+**Basically wolf clones
 *Woolly Mammoth
+**Tier 3 tame (as if they drop eggs haha no you need their embryos)
+**Found in tundras
+**Have a frost breath that slows down surrounding mobs and a stomp that can make rocks pop out of the ground
 *Woolly Rhino
+**Tier 2 tame
+**Have a charge attack like the trike that can kill in one hit (most of the time) but will cooldown after hitting a mob or after 10 seconds
+**The cooldown for the charge attack is double that of the trike's
 
 =Fish=
-*Anglerfish
+*Angler
+**Tier 2 tame
+**Found in dark oceans (see planned new features page)
+**Can create what is basically a dynamic light source but for underwater
 *Dunkelosteous
+**Tier 2 tame
+**Found in aquifers underground
+**Can harvest or mine stone related blocks and ores for you
 *Leedsicthys
+**Untameable
+**Beeg fish that drops lots of leedsicthys meat
+**This leedsicthys meat can grant strength 3, resistance 3, and fire resistance 3 when cooked and consumed
 *Megalodon
-*Onchopristis 
-*Xiphactinus
+**Tier 3 tame
+**Will not attack players unless they're below full health
+**When tamed their bites can be used to 
 
 =Birds=
 *Alexornis
 *Argentavis
+**Tier 2 tame
+**Basically
+**Somewhat slow but will become tired and forcibly come down to the ground after 12 minutes being flown when ridden
 *Cathayornis
+**Tier 3 tame
+**Found in volcano biomes (see planned new features page), but their spawn rules are similar to that of the generation rules of a woodland mansion
+**Basically phoenixes that can be ridden and flown on
+**If killed they will become an ash pit that will come back from the dead within 3 ingame days
+**Will become tired and forcibly come down to the ground after 12 minutes being flown when ridden
 *Enantiophoenix
+**Tier 2 tame
+**Found in redwood forests (see planned new features page)
+**Like to eat honey, but may occasionally spit it out at their targets to immobolize them or disable flight
+**Will become tired and forcibly come down to the ground after 8 minutes being flown when ridden
 *Haast's Eagle
+**Untameable
+**Will come down to kill you if you kill too many creatures added by the addon, but they can also be found spawning above y level 256 at all biomes
 *Kairuku
 *Laughing Owl
+**Untameable
+**Found in snowy taigas
+**If you stay too close for them for too long or attack them they'll scream, which shakes the screen, breaks your eardrums, and attract the attention of nearby predators
 *Moa
 *Pelagornis
+**Tier 2 tame
+**Can be used as a flying and aquatic mount all in one
+**Will become tired and forcibly come down to the ground after 3 minutes being flown when ridden
 *Terror Bird
+**Tier 2 tame
+**Found in savannahs
+**Are omnivorous
+**Can harvest pumpkins and melons
 
 =Amphibians=
 *Beelzebufo
+**Tier 2 tame
+**Found in swamps
+**Beeg frog
+**Can use their long tongues to drag targets towards them or as grapple hooks
+**Can be used as an amphibious mount
 *Diplocaulus
-*Hyloplesion 
+**Tier 1 tame
+**Found in rivers or small patches of water in plains/savannahs
+**Can be ridden and used to harvest dirt, sand, gravel, and clay
+*Hyloplesion
+**Untameable
+**Found in the end
 *Koolasuchus
 *Prionosuchus 
 
 =Invertebrates=
 *Aphthoroblattina
+**Untameable
+**Found underground (except lush caves)
+**Can be milked and farmed
+**Their milk can be used to create antidotes for all negative effects
 *Arthropluera
+**Tier 2 tame
+**Found in lush caves
+**Can convert plant related matter into bonemeal + exp
+**Can harvest bonemeal from plant related matter
+**Can climb walls and ceilings
 *Darekia
+**Untameable
+**Found in jungles and redwood forests (see planned new features page)
+**Will poison you until you die
 *Eurypterus
+**Found in the ocean floor
+**Will poison you until you die, but they cannot swim up
 *Hallucigenia
+**Untameable
+**Can be picked up and thrown to deal damage towards enemies
 *Jellyfish
+**Untameable
+**Found spawning from prismarine shards in prismarine oceans (see planned new features page)
 *Meganeura
+**Untameable
+**Found in swamps
+**Are neutral
 *Megaarachnid
+**Tier 2 tame
+**Found in spider dens underground
+**Have a poisonous bite and can shoot webs
+**Can climb up walls
 *Nautilus
+**Untameable
+**Drop nautilus shells and thats it i guess
 *Opabinia
+**Untameable
 *Prodryas
+**Tier 2 tame
+**Found in flower forests
+**Can be used as flying mount
+**Can use telekinesis to knock back mobs and pick up and throw blocks or mobs
+**Can create a shield that can make it immune to all sorts of attacks but it doesn't last long
+**Will become tired and forcibly come down to the ground after 5 minutes being flown when ridden
 *Pulmonoscorpius
+**Tier 2 tame
+**Found underground (except lush caves)
+**Can be ridden and used to poison and paralyze mobs
 *Tick
-*Titanomyrma
+**Untameable
+**Found underground
+**Are as big as a bee
+**Will stick to players or mobs and drain their health overtime
+**Will go away when their host dies or goes near fire
 *Trilobite
+**Untameable
+**Found in rivers and the ocean floor
+**Pretty boring
 *Tusoteuthis
+**Tier 2 tame
+**Really big
 *Undopterix
+**Tier 2 tame
+**Found in badlands
+**Can be used as flying mount
+**Can spit webs at their targets or create a web to drag their targets along
+**Will become tired and forcibly come down to the ground after 5 minutes being flown when ridden
 *Websteroprion
+**Untameable
+**Basically ARK deathworms but underwater only
+**Found in dark oceans (see planned new features page)
