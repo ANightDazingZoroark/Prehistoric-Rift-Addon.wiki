@@ -1,55 +1,5 @@
 This page will be about the new features that will be added by the addon (besides the mobs of course)
 
-=Items=
-*Exotic Meat
-**Dropped by most of the new mobs
-**Can be cooked
-*Dodo Meat
-**Dropped exclusively by Dodos
-**Grants absorption
-*Hadrosaur Meat
-**Dropped by hadrosaurs (Parasaurolophus, Corythosaurus, and Edmontosaurus)
-**Grants saturation
-*Exotic Feathers
-**Dropped by anything with feathers
-**Can be turned into feathers
-*Tribute Items
-**Every new mob will drop their own tribute item
-*Creature Armor
-**Yes its horse armor but for stuff that are not horses
-**Come in different kinds
-*Chitin
-**Dropped by arthropods (spiders, silverfish, arthropluera, etc)
-**can be used to make bandages which heal the player and stop the bleeding status effect
-*Tent
-**Can be placed in overworld
-**Allows you to skip the night on the go
-**Does not reset spawn point
-*Tool Forge
-**is now required to make the vanilla tools and armor
-**is divided into tiers which sets limits on what kind of stuff you can make
-**can be upgraded with the smithing hammer which can be crafted in it
-*Furniture Smith
-**Required to make furniture
-**Is powered by blueprints
-*Alcoholic Drinks
-**includes beer, vodka, and wine
-**can be made by crushing potatoes (vodka), berries (wine), or wine (beer) in a mortar and pestle and brewing them
-**when the above are drank by a player, will give them strength, nausea, and swiftness
-**can be used to instantly tame creatures but at the cost of having to give them alcoholic drinks every day or else they will die
-*Mortar and Pestle
-**is required to make stuff like blaze powder and crushed shells
-*Platform Modules
-**are modules that can be placed on top of platforms (besides blocks used for crafting and beds)
-**has the ff:
-***storage module (has 5 double chest's worth of storage)
-***passenger module (has 6 extra seats for more passengers)
-***turret module (can shoot anything like a regular turret)
-*Cactus sap
-**can replenish hunger and thirst when consumed
-*Tech Forge
-**is needed to make tech related stuff
-
 =Biomes=
 All the biomes will get an overhaul of some kind, and maybe new biomes will get added
 *Volcanoes
@@ -61,12 +11,16 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 *Granite Valley
 **a variant of the plains valley where patches of granite and diorite can be found
 **has a few tall trees
-*Deep Seafloor
+*Dark ocean
 **Lots of Websteroprions, Anglerfish, scary plants, and other stuff you would rather not be with
+**Are very very dark
 *Redwood Forests
 **Tall indestructible trees
 *Cold Deserts
 **basically regular deserts except that its cold and its snowy
+*Icy Caves
+**Regular caves but covered in ice all over
+**Have icy stalactites and stalagmites too
 
 =Structures=
 *Beaver Dams
@@ -77,9 +31,17 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 *Yi qui nest
 **A large nest Yi qui will only spawn in
 **Full of toxic waste and stuff
+*Spider Dens
+**Yes, lots of spiders, cobwebs, and treasure
+*Creature Caverns 
+**Underground random lairs full of buffed creatures, a miniboss, and some epic loot
+**Basically underground dungeons for this addon
+*Illager camp
+**Have a couple of tamed creatures and a couple of Illagers
+**Will also have a gunsmith and a revival machine
 *Laboratories
-**Full of illager scientists, vindicators, dilos, turrets, and other strange equipment
-**Has a testing area with a Mob-Energy Spectrometer, a Mob Summoner, or a Tool Infuser
+**Full of illager scientists, vindicators, tamed creatures, turrets, and other strange equipment
+**Also have incubators, dna extractors, and cultivators
 *Underground Laboratories
 **Basically an underground version of the labs
 **Have teleporters that lead to the surface, dorm rooms, storage area, and pillager scientists
@@ -87,17 +49,14 @@ All the biomes will get an overhaul of some kind, and maybe new biomes will get 
 **Laboratories that look like submarines or underwater facilities
 *Nether Outposts
 **Laboratories based in the nether
-*End Outposts
-**Laboratories based in the end
-*Spider Dens
-**Yes, lots of spiders, cobwebs, and treasure
 
 =Guns and other weaponry=
-Yep
+Yep. These guns can only be obtained by killing Illagers or Piglins (who will equip and utilize them from this point on)
 *Pistol
 *Semi Automatic Rifle
 *Shotgun
 *Sniper Rifle
+*Carbine
 *Semi Automatic Sniper
 *RPG
 *Grenade
@@ -106,25 +65,31 @@ Yep
 *Electric Prod
 
 =Technology Stuff=
-*Pumpjack
-**Collects oil for you from the ground
-**Will slowly run out over time
 *Gunsmith
+**Uncraftable, only found in illager camps
 **Use this to craft guns
 *Mob Summoner
 **Can be used to summon creatures with sufficient amount of tribute items
-*Mob-Energy Spectrometer
-**Inserting certain items in it will summon a boss
 *Turret
-**When activated with a remote, will shoot anything except for its owner
+**When activated with a command console, will shoot certain targets based on the settings its given
 *Incubator
-**Keeps eggs warm to reduce hatch time
+**Uncraftable, only found in illager laboratories
+**Can hatch all eggs within 5 minutes regardless of any other conditions required for the egg
+**Must be powered by redstone
+*DNA Extractor 
+**Uncraftable, only found in illager laboratories
+**Must be given a nether star to make them able to convert tribute items into dna
+*Cultivator
+**Uncraftable, only found in illager laboratories
+**Convert DNA into eggs but require milk
+**Must be powered by redstone
 *Electric Fencing
 **Allows you to make an electric fence system to keep most mobs away
 *Electric Fence Post
 **Keeps the fencing together
-*Tool Infuser
-**Allows you to craft tools with tribute items from certain mobs
+*Revival Machine
+**Uncraftable, only found in illager camps
+**When activated by a player all tamed creatures that die will teleport here as they are at least 320 blocks away from it
 
 =Furniture=
 Crafted in the crafting table
@@ -155,12 +120,8 @@ Crafted in the crafting table
 *Nests
 **Will spawn randomly throughout the world containing eggs
 **Appearance depends on the eggs in the nest and area it is in
-*Eggs
-**Will be laid by whatever the hell can lay eggs
-**If player is in a 7 x 7 range within them, the baby is automatically tamed to them
-**Breeding can also make eggs
 *Oil
 **Required to power the technology related stuff and make plastic furniture
-*Hadrosaur Wagon
-**Can be attached to hadrosaurs like horses in real life
+*Wagon
+**Can be attached to certain creatures like horses in real life
 *Difficulty scaling
