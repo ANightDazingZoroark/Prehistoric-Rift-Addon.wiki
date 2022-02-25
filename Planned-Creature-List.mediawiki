@@ -277,10 +277,11 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Untameable
 **Found in rivers, may come out just to poison you
 *Titanophoneus
-**Tier 2 tame
+**Tier 1 tame
 **Found in warped or crimson forests
 **Are completely covered in warped or crimson fungi to the point of blindness
 **The fungi can be sheared off
+**Basically a wold clone
 
 =Mammals=
 *Aegyptopithecus
