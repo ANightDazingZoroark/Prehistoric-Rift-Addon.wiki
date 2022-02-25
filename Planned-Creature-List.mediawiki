@@ -105,8 +105,8 @@ This is the master list of mobs that will be added to the addon. Please note tha
 *Pachyrhinosaurus
 **Tier 1 tame
 **Found in taigas
-**Are covered with thick fur
-**idk what to do with them tbh
+**Are covered in a thick layer of wool
+**The wool can be sheared and dyed
 *Pegomastax
 **Tier 1 tame
 **Can be found in plains
