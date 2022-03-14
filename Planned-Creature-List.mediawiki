@@ -74,6 +74,7 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Apex predator
 **Found in the redwoods biomes (see planned new features page) and large taiga biomes
 **Besides from killing wild Giganotos, their eggs can be found in giganotosaurus nests
+**The lower their health the stronger they get and the less damage they can take
 *Hysilophodon
 **Tier 1 tame
 **Can be found by breaking leaf blocks, when they come out they will vomit at you, dealing 1 damage and making you blind
