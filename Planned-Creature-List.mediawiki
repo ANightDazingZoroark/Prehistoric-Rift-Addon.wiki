@@ -20,6 +20,9 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Tier 2 tame
 **Found in oceans
 **An aquatic sauropod 
+*Carcharodontosaurus
+**Tier 2 tame
+**Are extremely strong but slow and frail
 *Carnotaurus
 **Tier 2 tame
 **Found in plains
@@ -113,6 +116,10 @@ This is the master list of mobs that will be added to the addon. Please note tha
 **Can be found in plains
 **May steal crops from your farms, if you attempt to interrupt them they will fight back by using their quills
 **Can be tamed and repurposed for automatic harvesting
+*Pyroraptor
+**Tier 1 tame
+**Can be found in basalt deltas
+**Are basically covered in fire and can burn anything they attack
 *Rugops
 **Tier 2 tame
 **Found in the end
