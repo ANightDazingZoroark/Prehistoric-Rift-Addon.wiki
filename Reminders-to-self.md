@@ -1,0 +1,1 @@
+* When a creature is low on energy its speed becomes original speed * 0.45
