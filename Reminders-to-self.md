@@ -9,3 +9,18 @@
   * 1 - neutral
   * 2 - aggressive
   * 3 - passive
+  * 4 - turret (dilophosaurus only)
+* Values for bary forced attack:
+  * 0 - none
+  * 1 - bite
+  * 2 - claw
+* Values for direbear forced attack:
+  * 0 - none
+  * 1 - bite
+  * 2 - stomp
+  * 3 - claw
+* Values for direwold forced attack:
+  * 0 - none
+  * 1 - bite
+  * 2 - slash (werewolf only)
+  * 3 - breath (werewolf only)
